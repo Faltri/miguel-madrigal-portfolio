@@ -333,38 +333,8 @@
           <p class="body"><a class="link" href="mailto:miguelmadrigalwork@gmail.com">miguelmadrigalwork@gmail.com</a></p>
         </div>
 
-        <form class="form" id="book-form" novalidate>
-          <!-- Trap for spam robots. People never see or fill it. Its name must not look like a real field
-               (name, email, company, address…), or browsers autofill it and real messages get blocked. -->
-          <input class="hp" type="text" name="hp_check" tabindex="-1" autocomplete="off" aria-hidden="true">
-          <div class="field">
-            <label for="f-name"><span class="en" lang="en">Name</span><span class="ja" lang="ja">お名前</span></label>
-            <input id="f-name" name="name" type="text" autocomplete="name" required>
-          </div>
-          <div class="field">
-            <label for="f-email"><span class="en" lang="en">Email</span><span class="ja" lang="ja">メールアドレス</span></label>
-            <input id="f-email" name="email" type="email" autocomplete="email" inputmode="email" required>
-          </div>
-          <div class="field">
-            <label for="f-service"><span class="en" lang="en">Package</span><span class="ja" lang="ja">プラン</span></label>
-            <select id="f-service" name="service">
-              <option value="" data-en="Choose…" data-ja="選択してください…">Choose…</option>
-              <option value="basic" data-en="Basic — ¥10,000" data-ja="ベーシック — ¥10,000">Basic — ¥10,000</option>
-              <option value="standard" data-en="Standard — ¥25,000" data-ja="スタンダード — ¥25,000">Standard — ¥25,000</option>
-              <option value="rolling" data-en="Rolling Shots — ¥40,000" data-ja="ローリング撮影 — ¥40,000">Rolling Shots — ¥40,000</option>
-              <option value="other" data-en="Business / something else" data-ja="法人・その他">Business / something else</option>
-            </select>
-          </div>
-          <div class="field">
-            <label for="f-msg"><span class="en" lang="en">Your car and what you have in mind</span><span class="ja" lang="ja">車種・撮影のご希望</span></label>
-            <textarea id="f-msg" name="message" rows="4" required></textarea>
-          </div>
-          <button class="form__send" type="submit" data-state="idle">
-            <span class="en" lang="en">Send</span><span class="ja" lang="ja">送信する</span>
-            <svg class="form__tick" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path pathLength="1" d="M2.5 8.5l3.5 3.5 7.5-8"/></svg>
-          </button>
-          <p class="form__status" id="form-status" role="status" hidden></p>
-        </form>
+        <!-- The contact form was removed on 2026-11-28: its mail service accepted messages but did not
+             deliver them. It is kept in _archived/old-copy/contact-form.html with notes on bringing it back. -->
       </div>
     </section>
   </main>
