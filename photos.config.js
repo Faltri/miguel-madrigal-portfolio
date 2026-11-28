@@ -50,7 +50,7 @@ module.exports = {
 
   pitch: {
     slug: 'three-gr86', src: '20260818-DSC08954.jpg',
-    alt: { en: 'Three orange Toyota GR86s side by side on the expressway, photographed from the car ahead', ja: '高速道路を並走する3台のオレンジのトヨタ GR86、前走車から撮影' }
+    alt: { en: 'Three orange Toyota GR86s side by side on the expressway', ja: '高速道路を並走する3台のオレンジのトヨタ GR86' }
   },
 
   gallery: [
@@ -63,14 +63,14 @@ module.exports = {
     { slug: 'nsx-shrine', src: '20140101-DSC08617.jpg', slot: 2,       // night · symmetrical, red gate
       alt: { en: 'White Honda NSX in front of a red shrine gate at night', ja: '夜、朱色の神社の門の前に停まる白いホンダ NSX' } },                              // CONFIRM: shrine name
     { slug: 'rx7-mountain-sun', src: '20261125-DSC06769.jpg', slot: 3, // day   · rolling, into the sun
-      alt: { en: 'Pink Mazda RX-7 driving into the low sun on a mountain road, photographed from the car behind', ja: '山道で低い太陽に向かって走るピンクのマツダ RX-7、後続車から撮影' } },   // CONFIRM: car, location
+      alt: { en: 'Pink sports car driving into the low sun on a mountain road', ja: '山道で低い太陽に向かって走るピンクのスポーツカー' } },
     { slug: '935-k3-neon', src: '20260711-DSC09946.jpg', slot: 8,      // night · low angle, neon
       alt: { en: 'Porsche 935 K3 race car parked under neon signs in Shinjuku, Tokyo', ja: '新宿のネオンの下に停まるポルシェ 935 K3' } },
     { slug: 'miata-big-sky', src: '20260727-DSC02925.jpg', slot: 9,    // day   · small car, big sky
       alt: { en: 'Mazda Miata NA under a wide summer sky near Tokyo Gate Bridge', ja: '東京ゲートブリッジ近く、夏空の下のユーノス ロードスター NA' } },
     { slug: 'rx7-tunnel', src: '20140101-DSC00821.jpg', slot: 4,       // night · rolling, orange tunnel
-      alt: { en: 'VeilSide Mazda RX-7 rolling through an orange-lit expressway tunnel at night', ja: 'オレンジ色に照らされたトンネルを走るヴェイルサイドのマツダ RX-7' } },
+      alt: { en: 'Mazda RX-7 rolling through an orange-lit tunnel at night', ja: 'オレンジ色に照らされたトンネルを走るマツダ RX-7' } },
     { slug: 'nsx-r35-tower', src: '20260902-DSC09875.jpg', slot: 7,    // day   · two cars, tower behind
-      alt: { en: 'Red Honda NSX and white Nissan GT-R R35 parked in front of a tower in Odaiba, Tokyo', ja: 'お台場のビルを背景に並ぶ赤いホンダ NSX と白い日産 GT-R R35' } }                // CONFIRM: "Odaiba"
+      alt: { en: 'Red Honda NSX and white Nissan GT-R R35 parked in front of a tower', ja: 'ビルを背景に並ぶ赤いホンダ NSX と白い日産 GT-R R35' } }
   ]
 };

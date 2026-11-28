@@ -83,14 +83,24 @@
     }, { passive: true });
   }
 
-  /* ---------- booking: "Book this" pre-selects the package; the form emails Miguel ---------- */
+  /* ---------- booking: "Book this" pre-selects the package; the form emails Miguel ----------
+     The Send button has four states (data-state on the button, styled in site.css):
+       idle -> sending -> sent      (the tick is drawn only after the mail service confirms)
+                       -> failed    (button says "Try again", what the visitor typed is kept)        */
   var MSG = {
-    sending: { en: 'Sending…', ja: '送信中…' },
-    sent: { en: 'Sent. I’ll get back to you soon — for a faster reply, DM @migumadrigal.', ja: '送信しました。近日中にご連絡します。お急ぎの方は @migumadrigal へDMをどうぞ。' },
+    sent: { en: 'Message sent. I’ll reply by email. For a faster answer, DM @migumadrigal.', ja: '送信しました。メールでご返信します。お急ぎの方は @migumadrigal へDMをどうぞ。' },
     missing: { en: 'Please fill in your name, email and message.', ja: 'お名前・メールアドレス・メッセージをご記入ください。' },
     badEmail: { en: 'That email address doesn’t look right.', ja: 'メールアドレスをご確認ください。' },
     failed: { en: 'Couldn’t send. Please email ' + EMAIL + ' or DM @migumadrigal.', ja: '送信できませんでした。' + EMAIL + ' へのメール、または @migumadrigal へのDMでご連絡ください。' }
   };
+  var SEND = {
+    idle: { en: 'Send', ja: '送信する' },
+    sending: { en: 'Sending…', ja: '送信中…' },
+    sent: { en: 'Sent', ja: '送信完了' },
+    failed: { en: 'Try again', ja: 'もう一度送信' }
+  };
+  var MIN_SENDING_MS = 700;   // keep "Sending…" on screen long enough to read, even on a fast connection
+
   function initBooking() {
     var select = $('#f-service');
     document.addEventListener('click', function (e) {
@@ -100,32 +110,62 @@
 
     var form = $('#book-form'), status = $('#form-status'), btn = form && form.querySelector('button[type="submit"]');
     if (!form) return;
-    function say(key) { status.hidden = false; status.textContent = MSG[key][currentLang()]; }
+
+    function say(key) {
+      status.hidden = !key;
+      status.setAttribute('data-kind', key || '');
+      status.textContent = key ? MSG[key][currentLang()] : '';
+    }
+    function setSend(state) {
+      btn.setAttribute('data-state', state);
+      btn.querySelector('.en').textContent = SEND[state].en;
+      btn.querySelector('.ja').textContent = SEND[state].ja;
+      btn.disabled = state === 'sending' || state === 'sent';     // no double sends
+    }
+    // After a result, the button goes back to "Send" as soon as the visitor types again.
+    form.addEventListener('input', function () {
+      var state = btn.getAttribute('data-state');
+      if (state === 'sent' || state === 'failed') { setSend('idle'); say(''); }
+    });
 
     form.addEventListener('submit', function (e) {
       e.preventDefault();
+      if (btn.getAttribute('data-state') === 'sending') return;
       var name = $('#f-name').value.trim(), email = $('#f-email').value.trim(), message = $('#f-msg').value.trim();
-      if (form.querySelector('.hp').value) return;                       // bots fill the hidden field; people can't see it
       if (!name || !email || !message) return say('missing');
       if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return say('badEmail');
+      // Spam trap: robots fill the hidden field. Never fail silently — if a real person's
+      // browser filled it by mistake, they are told to email or DM instead.
+      if (form.querySelector('.hp').value) { setSend('failed'); return say('failed'); }
 
-      btn.disabled = true; say('sending');
+      setSend('sending'); say('');
+      var started = Date.now();
       var option = select.options[select.selectedIndex];
       fetch(FORM_URL, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
         body: JSON.stringify({
+          _subject: 'Website enquiry from ' + name,
+          _replyto: email,                       // so "Reply" in Gmail answers the visitor
+          _template: 'table',
           Name: name,
           Email: email,
           Service: select.value ? option.getAttribute('data-en') : 'N/A',
           Message: message
         })
       }).then(function (res) {
-        if (!res.ok) throw new Error('Form service answered ' + res.status);
-        form.reset(); say('sent');
+        // The mail service can answer "200 OK" and still refuse the message,
+        // so only its own success flag counts as sent.
+        return res.json().catch(function () { return null; }).then(function (data) {
+          if (!res.ok || !data || String(data.success) !== 'true') throw new Error('Form service did not accept the message');
+        });
+      }).then(function () {
+        return new Promise(function (done) { setTimeout(done, Math.max(0, MIN_SENDING_MS - (Date.now() - started))); });
+      }).then(function () {
+        form.reset(); setSend('sent'); say('sent');
       }).catch(function () {
-        say('failed');
-      }).then(function () { btn.disabled = false; });
+        setSend('failed'); say('failed');
+      });
     });
   }
 

@@ -100,7 +100,6 @@ body.lang-ja .hero__h { font-size: 1.6rem; font-weight: 600; line-height: 1.4; l
 .pitch__cta { margin-top: 6px; }
 .pitch__photo { margin-top: 26px; }
 .pitch__photo img { width: 100%; }
-.pitch__photo figcaption { padding: 8px var(--gut) 0; font-size: 0.75rem; color: var(--dim); }
 
 /* =====================================================================
    WORK — one photo per row on phones, a grid of three on desktop
@@ -130,7 +129,7 @@ body.lang-ja .plan__name { letter-spacing: 0; }
    AREA PAGES — spots and questions (tokyo.html … chiba.html)
    ===================================================================== */
 .hero__h--long { font-size: 1.625rem; line-height: 1.14; letter-spacing: -0.015em; }
-body.lang-ja .hero__h--long { font-size: 1.35rem; line-height: 1.45; letter-spacing: 0; }
+body.lang-ja .hero__h--long { font-size: 1.35rem; line-height: 1.45; letter-spacing: 0; word-break: keep-all; overflow-wrap: anywhere; }
 .hero__text > .label { margin-bottom: 8px; }
 .spots, .faq { padding: 72px var(--gut) 0; }
 .spots__list, .faq__list { margin: 22px 0 0; border-top: 1px solid var(--ink); }
@@ -180,8 +179,28 @@ body.lang-ja .field label { font-size: 0.75rem; }
 .field select { appearance: none; -webkit-appearance: none; }
 .field select option { background: var(--ground); color: var(--ink); }
 .field input:focus, .field select:focus, .field textarea:focus { border-bottom-color: var(--ink); }
-.form__send { justify-self: start; min-height: 46px; padding: 0 26px; border: 1px solid var(--ink); background: var(--ink); color: var(--ground); font-size: 0.8125rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; cursor: pointer; }
+.form__send { position: relative; display: inline-flex; align-items: center; justify-content: center; gap: 10px; justify-self: start; min-width: 148px; min-height: 46px; padding: 0 26px; overflow: hidden; border: 1px solid var(--ink); background: var(--ink); color: var(--ground); font-size: 0.8125rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; cursor: pointer; transition: background-color 0.25s ease, color 0.25s ease; }
+.form__send:disabled { opacity: 1; }
+/* sending: a thin line runs along the bottom edge of the button */
+.form__send::after { content: ''; position: absolute; left: 0; bottom: 0; width: 40%; height: 2px; background: var(--ground); opacity: 0; }
+.form__send[data-state="sending"] { cursor: progress; }
+.form__send[data-state="sending"]::after { opacity: 1; animation: send-run 1s ease-in-out infinite; }
+/* sent: the button empties to an outline and a tick is drawn */
+.form__send[data-state="sent"] { background: transparent; color: var(--ink); cursor: default; }
+.form__tick { display: none; flex: none; fill: none; stroke: currentColor; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }
+.form__tick path { stroke-dasharray: 1; stroke-dashoffset: 1; }
+.form__send[data-state="sent"] .form__tick { display: block; }
+.form__send[data-state="sent"] .form__tick path { animation: send-tick 0.38s 0.15s ease-out forwards; }
+@keyframes send-run { from { transform: translateX(-100%); } to { transform: translateX(250%); } }
+@keyframes send-tick { to { stroke-dashoffset: 0; } }
 .form__status { font-size: 0.8125rem; color: var(--dim); }
+.form__status[data-kind="sent"] { color: var(--ink); animation: status-in 0.4s 0.2s ease-out both; }
+@keyframes status-in { from { opacity: 0; transform: translateY(4px); } }
+@media (prefers-reduced-motion: reduce) {
+  .form__send { transition: none; }
+  .form__send[data-state="sending"]::after, .form__status[data-kind="sent"] { animation: none; }
+  .form__send[data-state="sent"] .form__tick path { animation: none; stroke-dashoffset: 0; }
+}
 
 /* =====================================================================
    FOOT + DOCK
@@ -228,7 +247,6 @@ body.lang-ja .field label { font-size: 0.75rem; }
   .pitch__text { padding: 0; }
   .pitch__photo { margin-top: 0; justify-self: end; }
   .pitch__photo img { width: auto; max-width: 100%; max-height: 86vh; }
-  .pitch__photo figcaption { padding-left: 0; }
   .about { display: grid; grid-template-columns: 200px minmax(0, 1fr); gap: 34px; align-items: start; }
   .about__photo { width: 100%; }
   .about__text { margin-top: 0; }

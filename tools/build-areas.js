@@ -51,6 +51,8 @@ function block(html, re, what) {
     const srcset = widths.map(w => `${src(w)} ${w}w`).join(', ');
     const sizes = '(min-width: 960px) 36vw, (min-width: 640px) 52vw, 100vw';
     const url = `${SITE}/${a.slug}.html`;
+    // Optional parts: only shown when areas.config.js has text for them that Miguel has confirmed.
+    const spots = a.spots || [], faq = a.faq || [];
 
     const ld = {
       '@context': 'https://schema.org',
@@ -68,16 +70,41 @@ function block(html, re, what) {
             { '@type': 'ListItem', position: 2, name: a.breadcrumb, item: url }
           ]
         },
-        {
-          '@type': 'FAQPage', mainEntity: a.faq.map(f => ({
+        ...(faq.length ? [{
+          '@type': 'FAQPage', mainEntity: faq.map(f => ({
             '@type': 'Question', name: f.q.en, acceptedAnswer: { '@type': 'Answer', text: f.a.en }
           }))
-        }
+        }] : [])
       ]
     };
 
     const contact = contactRaw.replace(/(<section class="contact" id="contact">\s*<p class="label">[\s\S]*?<\/p>)/,
       `$1\n      <h2 class="statement statement--sm">${bi({ en: `Reserve your ${a.name.en} shoot.`, ja: a.book.ja })}</h2>`);
+
+    const spotsHtml = !spots.length ? '' : `    <section class="spots" id="spots">
+      <p class="label"><span class="en" lang="en">Where we shoot</span><span class="ja" lang="ja">撮影スポット</span></p>
+${a.spotsHeading ? `      <h2 class="statement statement--sm">${bi(a.spotsHeading)}</h2>\n` : ''}      <ol class="spots__list">
+${spots.map((s, i) => `        <li class="spot">
+          <span class="spot__no" aria-hidden="true">${pad(i + 1)}</span>
+          <h3 class="spot__name">${bi(s.name)}</h3>${s.about ? `
+          <p class="spot__about">${bi(s.about)}</p>` : ''}${s.best ? `
+          <p class="spot__best"><span class="label"><span class="en" lang="en">Best time</span><span class="ja" lang="ja">おすすめの時間帯</span></span> ${bi(s.best)}</p>` : ''}
+        </li>`).join('\n')}
+      </ol>
+    </section>
+
+`;
+    const faqHtml = !faq.length ? '' : `    <section class="faq" id="faq">
+      <p class="label"><span class="en" lang="en">Questions</span><span class="ja" lang="ja">よくあるご質問</span></p>
+${a.faqHeading ? `      <h2 class="statement statement--sm">${bi(a.faqHeading)}</h2>\n` : ''}      <dl class="faq__list">
+${faq.map(f => `        <div class="faq__item">
+          <dt>${bi(f.q)}</dt>
+          <dd>${bi(f.a)}</dd>
+        </div>`).join('\n')}
+      </dl>
+    </section>
+
+`;
 
     const page = `<!DOCTYPE html>
 <html lang="en">
@@ -130,45 +157,20 @@ ${JSON.stringify(ld, null, 2)}
       <div class="hero__text">
         <p class="label">${bi(a.area)}</p>
         <h1 class="hero__h hero__h--long">${bi(a.heading)}</h1>
-        <p class="hero__p">${bi(a.intro)}</p>
-        <p class="hero__links">
+${a.intro ? `        <p class="hero__p">${bi(a.intro)}</p>\n` : ''}        <p class="hero__links">
           <a class="link link--strong" href="https://ig.me/m/migumadrigal" target="_blank" rel="noopener">
             <span class="en" lang="en">Message me on Instagram</span><span class="ja" lang="ja">InstagramのDMで相談する</span>
           </a>
-          <a class="link" href="#spots">
-            <span class="en" lang="en">Where we shoot</span><span class="ja" lang="ja">撮影スポット</span>
-          </a>
+          ${spots.length
+            ? '<a class="link" href="#spots"><span class="en" lang="en">Where we shoot</span><span class="ja" lang="ja">撮影スポット</span></a>'
+            : '<a class="link" href="#pricing"><span class="en" lang="en">Packages</span><span class="ja" lang="ja">プラン</span></a>'}
         </p>
       </div>
     </section>
 
-    <section class="spots" id="spots">
-      <p class="label"><span class="en" lang="en">Where we shoot</span><span class="ja" lang="ja">撮影スポット</span></p>
-      <h2 class="statement statement--sm">${bi(a.spotsHeading)}</h2>
-      <ol class="spots__list">
-${a.spots.map((s, i) => `        <li class="spot">
-          <span class="spot__no" aria-hidden="true">${pad(i + 1)}</span>
-          <h3 class="spot__name">${bi(s.name)}</h3>
-          <p class="spot__about">${bi(s.about)}</p>
-          <p class="spot__best"><span class="label"><span class="en" lang="en">Best time</span><span class="ja" lang="ja">おすすめの時間帯</span></span> ${bi(s.best)}</p>
-        </li>`).join('\n')}
-      </ol>
-    </section>
+${spotsHtml}    ${packages}
 
-    ${packages}
-
-    <section class="faq" id="faq">
-      <p class="label"><span class="en" lang="en">Questions</span><span class="ja" lang="ja">よくあるご質問</span></p>
-      <h2 class="statement statement--sm">${bi(a.faqHeading)}</h2>
-      <dl class="faq__list">
-${a.faq.map(f => `        <div class="faq__item">
-          <dt>${bi(f.q)}</dt>
-          <dd>${bi(f.a)}</dd>
-        </div>`).join('\n')}
-      </dl>
-    </section>
-
-    ${contact}
+${faqHtml}    ${contact}
   </main>
 
   ${foot}
