@@ -1,10 +1,12 @@
 {
   "name": "miguel-madrigal-portfolio",
   "version": "1.0.0",
-  "description": "migumadrigal.com — static site. \"npm run photos\" builds the homepage photos from photos.config.js.",
+  "description": "migumadrigal.com — static site. \"npm run build\" rebuilds the homepage photos (photos.config.js) and the six area pages (areas.config.js).",
   "main": "tools/build-photos.js",
   "scripts": {
-    "photos": "node tools/build-photos.js"
+    "photos": "node tools/build-photos.js",
+    "areas": "node tools/build-areas.js",
+    "build": "node tools/build-photos.js && node tools/build-areas.js"
   },
   "repository": {
     "type": "git",

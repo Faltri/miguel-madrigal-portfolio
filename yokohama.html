@@ -1,808 +1,295 @@
 <!DOCTYPE html>
 <html lang="en">
+<!--
+  Area page for Yokohama. WRITTEN BY "npm run areas" — do not edit by hand.
+  Text: areas.config.js. Header, packages, contact and footer: copied from index.html.
+-->
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Yokohama & Daikoku PA Car Photographer | Meets & Night Shoots (横浜 大黒PA 車 撮影)</title>
-  <meta name="description" content="Professional automotive photography in Yokohama & Daikoku PA, Kanagawa. Specialized in Daikoku car meet coverage, Minato Mirai illuminated backdrops, and industrial harbor rolling shots.">
-  <meta name="keywords" content="Yokohama car photographer, Daikoku PA photoshoot, Daikoku car meet photographer, Minato Mirai automotive photography, Yokohama rolling shots, 横浜 車 撮影, 大黒PA 撮影, みなとみらい 車写真">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Yokohama &amp; Daikoku PA Car Photographer | Meets &amp; Night Shoots (横浜 大黒PA 車 撮影)</title>
+  <meta name="description" content="Professional automotive photography in Yokohama &amp; Daikoku PA, Kanagawa. Specialized in Daikoku car meet coverage, Minato Mirai illuminated backdrops, and industrial harbor rolling shots.">
   <meta name="author" content="Miguel Madrigal">
+  <meta name="theme-color" content="#0b0b0c">
   <link rel="canonical" href="https://www.migumadrigal.com/yokohama.html">
 
-  <!-- Open Graph / Social Media -->
-  <meta property="og:title" content="Yokohama & Daikoku PA Car Photographer | Miguel Madrigal">
-  <meta property="og:description" content="Professional car photoshoot sessions at Daikoku Futo PA, Minato Mirai, and Yokohama Bay.">
-  <meta property="og:image" content="https://www.migumadrigal.com/assets/images/20260621-DSC07686.jpg">
+  <meta property="og:title" content="Yokohama &amp; Daikoku PA Car Photographer | Meets &amp; Night Shoots (横浜 大黒PA 車 撮影)">
+  <meta property="og:description" content="Professional automotive photography in Yokohama &amp; Daikoku PA, Kanagawa. Specialized in Daikoku car meet coverage, Minato Mirai illuminated backdrops, and industrial harbor rolling shots.">
+  <meta property="og:image" content="https://www.migumadrigal.com/assets/photos/share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
   <meta property="og:url" content="https://www.migumadrigal.com/yokohama.html">
-  <meta property="og:type" content="article">
+  <meta property="og:type" content="website">
   <meta property="og:locale" content="en_US">
   <meta property="og:locale:alternate" content="ja_JP">
-
-  <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Yokohama & Daikoku PA Car Photographer | Miguel Madrigal">
-  <meta name="twitter:description" content="Book professional photoshoot sessions at Daikoku PA and Yokohama Minato Mirai.">
-  <meta name="twitter:image" content="https://www.migumadrigal.com/assets/images/20260621-DSC07686.jpg">
+  <meta name="twitter:title" content="Yokohama &amp; Daikoku PA Car Photographer | Meets &amp; Night Shoots (横浜 大黒PA 車 撮影)">
+  <meta name="twitter:description" content="Professional automotive photography in Yokohama &amp; Daikoku PA, Kanagawa. Specialized in Daikoku car meet coverage, Minato Mirai illuminated backdrops, and industrial harbor rolling shots.">
+  <meta name="twitter:image" content="https://www.migumadrigal.com/assets/photos/share.jpg">
 
-  <!-- Schema.org JSON-LD Structured Data -->
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "ProfessionalService",
-        "@id": "https://www.migumadrigal.com/#business",
-        "name": "Miguel Madrigal - Yokohama & Daikoku Automotive Photography",
-        "url": "https://www.migumadrigal.com/yokohama.html",
-        "image": "https://www.migumadrigal.com/assets/images/20260621-DSC07686.jpg",
-        "priceRange": "$$$",
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": "Yokohama",
-          "addressRegion": "Kanagawa",
-          "addressCountry": "JP"
-        },
-        "geo": {
-          "@type": "GeoCoordinates",
-          "latitude": 35.4437,
-          "longitude": 139.6380
-        },
-        "areaServed": [
-          { "@type": "City", "name": "Yokohama" },
-          { "@type": "AdministrativeArea", "name": "Kanagawa" }
-        ]
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "ProfessionalService",
+      "@id": "https://www.migumadrigal.com/#business",
+      "name": "Miguel Madrigal - Yokohama & Daikoku Automotive Photography",
+      "url": "https://www.migumadrigal.com/yokohama.html",
+      "image": "https://www.migumadrigal.com/assets/photos/share.jpg",
+      "priceRange": "¥10,000–¥40,000",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Tokyo",
+        "addressRegion": "Kanto",
+        "addressCountry": "JP"
       },
-      {
-        "@type": "BreadcrumbList",
-        "itemListElement": [
-          {
-            "@type": "ListItem",
-            "position": 1,
-            "name": "Home",
-            "item": "https://www.migumadrigal.com/"
-          },
-          {
-            "@type": "ListItem",
-            "position": 2,
-            "name": "Yokohama & Daikoku PA Car Photography",
-            "item": "https://www.migumadrigal.com/yokohama.html"
-          }
-        ]
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 35.4437,
+        "longitude": 139.638
       },
-      {
-        "@type": "FAQPage",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "Can we shoot photos inside Daikoku PA during car meets?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes! We capture high-end automotive stills, detail close-ups, and meet atmosphere at Daikoku PA while respecting all facility regulations and smooth traffic flow."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What are the best locations in Yokohama for car photography?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Top Yokohama spots include Daikoku Futo Parking Area, Minato Mirai coastal skyline, Red Brick Warehouse perimeter, and the Yokohama Bay Bridge overpasses."
-            }
-          }
-        ]
+      "areaServed": {
+        "@type": "Place",
+        "name": "Yokohama"
       }
-    ]
-  }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.migumadrigal.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Yokohama & Daikoku PA Car Photography",
+          "item": "https://www.migumadrigal.com/yokohama.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "When is Daikoku PA best for photography?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Friday and Saturday nights (20:00 - 23:00) offer the most vibrant car culture scenes, while Sunday mornings offer peaceful golden sunlight for clean solo staging."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Are travel fees charged for Yokohama?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yokohama is part of our primary service area, meaning zero surprise travel surcharges for scheduled bookings!"
+          }
+        }
+      ]
+    }
+  ]
+}
   </script>
 
-  <!-- Google Fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Noto+Sans+JP:wght@400;500;700;800&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,700;0,800;1,400&display=swap" rel="stylesheet">
-
-  <!-- GLightbox CSS -->
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/glightbox/dist/css/glightbox.min.css" />
-
-  <!-- Custom Styles -->
-  <link rel="stylesheet" href="styles/index.css">
+  <link rel="preload" as="image" href="assets/photos/rx7-tunnel-1200.webp"
+        imagesrcset="assets/photos/rx7-tunnel-700.webp 700w, assets/photos/rx7-tunnel-1200.webp 1200w, assets/photos/rx7-tunnel-1800.webp 1800w"
+        imagesizes="(min-width: 960px) 36vw, (min-width: 640px) 52vw, 100vw">
+  <link rel="stylesheet" href="styles/site.css">
 </head>
 <body class="lang-en">
 
-  <!-- Ambient Background -->
-  <div class="ambient-background">
-    <div class="ambient-glow ambient-glow-1"></div>
-    <div class="ambient-glow ambient-glow-2"></div>
-    <div class="ambient-grid"></div>
-  </div>
-
-  <!-- Header / Navigation -->
-  <header class="header">
-    <div class="container">
-      <a href="index.html#home" class="logo">MIGUEL MADRIGAL</a>
-      
-      <!-- Nav Links -->
-      <nav class="nav-links">
-        <!-- English Nav Links -->
-        <a href="index.html#home" lang="en">Home</a>
-        <a href="index.html#about" lang="en">About</a>
-        <a href="index.html#portfolio" lang="en">Portfolio</a>
-        <a href="index.html#pricing" lang="en">Services</a>
-        <a href="index.html#contact" lang="en">Contact</a>
-
-        <!-- Japanese Nav Links -->
-        <a href="index.html#home" lang="ja" class="lang-hide">ホーム</a>
-        <a href="index.html#about" lang="ja" class="lang-hide">プロフィール</a>
-        <a href="index.html#portfolio" lang="ja" class="lang-hide">ギャラリー</a>
-        <a href="index.html#pricing" lang="ja" class="lang-hide">サービス</a>
-        <a href="index.html#contact" lang="ja" class="lang-hide">お問い合わせ</a>
-
-        <!-- Language Switcher Flags -->
-        <div class="lang-switcher">
-          <!-- English (UK Flag) -->
-          <button class="lang-btn active" data-lang="en" aria-label="Switch to English">
-            <svg viewBox="0 0 100 100">
-              <clipPath id="circle-clip-desktop">
-                <circle cx="50" cy="50" r="50" />
-              </clipPath>
-              <g clip-path="url(#circle-clip-desktop)">
-                <rect width="100" height="100" fill="#00247d"/>
-                <path d="M0 0 L100 100 M100 0 L0 100" stroke="#fff" stroke-width="12"/>
-                <path d="M0 0 L100 100 M100 0 L0 100" stroke="#cf142b" stroke-width="8"/>
-                <path d="M50 0 V100 M0 50 H100" stroke="#fff" stroke-width="20"/>
-                <path d="M50 0 V100 M0 50 H100" stroke="#cf142b" stroke-width="12"/>
-              </g>
-            </svg>
-          </button>
-          <!-- Japanese (Japan Flag) -->
-          <button class="lang-btn" data-lang="ja" aria-label="日本語に切り替え">
-            <svg viewBox="0 0 100 100">
-              <circle cx="50" cy="50" r="50" fill="#ffffff" stroke="#eeeeee" stroke-width="2" />
-              <circle cx="50" cy="50" r="28" fill="#e32929" />
-            </svg>
-          </button>
-        </div>
-      </nav>
-
-      <!-- Hamburger Button (Mobile) -->
-      <button class="hamburger" aria-label="Toggle navigation">
-        <span></span>
-        <span></span>
-        <span></span>
-      </button>
+  <header class="bar">
+    <a class="bar__name" href="index.html">Miguel Madrigal</a>
+    <nav class="bar__nav" aria-label="Sections">
+      <a href="index.html#portfolio"><span class="en" lang="en">Work</span><span class="ja" lang="ja">作品</span></a>
+      <a href="#pricing"><span class="en" lang="en">Packages</span><span class="ja" lang="ja">プラン</span></a>
+      <a href="#contact"><span class="en" lang="en">Contact</span><span class="ja" lang="ja">お問い合わせ</span></a>
+    </nav>
+    <div class="lang" role="group" aria-label="Language / 言語">
+      <button type="button" class="lang__btn" data-lang="en" aria-pressed="true">EN</button>
+      <button type="button" class="lang__btn" data-lang="ja" aria-pressed="false" lang="ja">日本語</button>
     </div>
   </header>
 
-  <!-- Mobile Nav Overlay -->
-  <div class="mobile-nav">
-    <nav class="mobile-nav-links">
-      <a href="index.html#home" lang="en">Home</a>
-      <a href="index.html#home" lang="ja" class="lang-hide">ホーム</a>
-      
-      <a href="index.html#portfolio" lang="en">Portfolio</a>
-      <a href="index.html#portfolio" lang="ja" class="lang-hide">作品一覧</a>
-      
-      <a href="#spots" lang="en">Yokohama Spots</a>
-      <a href="#spots" lang="ja" class="lang-hide">撮影スポット</a>
-      
-      <a href="#pricing" lang="en">Services</a>
-      <a href="#pricing" lang="ja" class="lang-hide">撮影プラン</a>
-      
-      <a href="#faq" lang="en">FAQ</a>
-      <a href="#faq" lang="ja" class="lang-hide">よくある質問</a>
-      
-      <a href="#booking" lang="en">Book Now</a>
-      <a href="#booking" lang="ja" class="lang-hide">予約する</a>
-
-      <!-- Language switcher inside mobile nav -->
-      <div class="lang-switcher" style="margin-left: 0; margin-top: 24px; justify-content: center;">
-        <button class="lang-btn active" data-lang="en" aria-label="Switch to English">
-          <svg viewBox="0 0 100 100"><clipPath id="c-uk-m-yok"><circle cx="50" cy="50" r="50"/></clipPath><g clip-path="url(#c-uk-m-yok)"><rect width="100" height="100" fill="#012169"/><path d="M0 0 L100 100 M100 0 L0 100" stroke="#fff" stroke-width="20"/><path d="M0 0 L100 100 M100 0 L0 100" stroke="#C8102E" stroke-width="12"/><path d="M50 0 V100 M0 50 H100" stroke="#fff" stroke-width="30"/><path d="M50 0 V100 M0 50 H100" stroke="#C8102E" stroke-width="18"/></g></svg>
-        </button>
-        <button class="lang-btn" data-lang="ja" aria-label="日本語に切り替え">
-          <svg viewBox="0 0 100 100"><clipPath id="c-jp-m-yok"><circle cx="50" cy="50" r="50"/></clipPath><g clip-path="url(#c-jp-m-yok)"><rect width="100" height="100" fill="#ffffff"/><circle cx="50" cy="50" r="30" fill="#bc002d"/></g></svg>
-        </button>
-      </div>
-    </nav>
-  </div>
-
-  <main>
-    <!-- Hero Section -->
-    <section class="location-hero">
-      <div class="container">
-        <div class="location-breadcrumb reveal">
-          <a href="index.html">Home</a>
-          <span>/</span>
-          <span>Locations</span>
-          <span>/</span>
-          <span style="color: var(--color-white-text);">Yokohama & Daikoku PA</span>
-        </div>
-
-        <div class="location-badge reveal reveal-delay-1">
-          <span lang="en">📍 Yokohama & Kanagawa Area</span>
-          <span lang="ja" class="lang-hide">📍 横浜・神奈川・大黒ふ頭エリア</span>
-        </div>
-
-        <h1 class="location-title reveal reveal-delay-2">
-          <span lang="en">Yokohama & Daikoku PA Car Photographer</span>
-          <span lang="ja" class="lang-hide">横浜・大黒PA 車 撮影 / ミーティング・夜景ロケ写真</span>
-        </h1>
-
-        <p class="location-subtitle reveal reveal-delay-3">
-          <span lang="en">The world capital of car culture. Get your build photographed at the legendary Daikoku Futo Parking Area, the modern neon lights of Minato Mirai, and industrial port backdrops across Yokohama Bay.</span>
-          <span lang="ja" class="lang-hide">世界中のカーガイが集う聖地「大黒PA」、みなとみらいの洗練されたイルミネーション、本牧埠頭の重厚な工業港湾。横浜ならではのドラマチックな世界観で愛車を撮影します。</span>
+  <main id="home">
+    <section class="hero">
+      <figure class="hero__photo">
+        <img src="assets/photos/rx7-tunnel-1200.webp" srcset="assets/photos/rx7-tunnel-700.webp 700w, assets/photos/rx7-tunnel-1200.webp 1200w, assets/photos/rx7-tunnel-1800.webp 1800w" sizes="(min-width: 960px) 36vw, (min-width: 640px) 52vw, 100vw" width="1800" height="2400" fetchpriority="high"
+             alt="VeilSide Mazda RX-7 rolling through an orange-lit expressway tunnel at night" data-alt-en="VeilSide Mazda RX-7 rolling through an orange-lit expressway tunnel at night" data-alt-ja="オレンジ色に照らされたトンネルを走るヴェイルサイドのマツダ RX-7">
+      </figure>
+      <div class="hero__text">
+        <p class="label"><span class="en" lang="en">Yokohama &amp; Kanagawa Area</span><span class="ja" lang="ja">横浜・神奈川・大黒ふ頭エリア</span></p>
+        <h1 class="hero__h hero__h--long"><span class="en" lang="en">Yokohama &amp; Daikoku PA Car Photographer</span><span class="ja" lang="ja">横浜・大黒PA 車 撮影 / ミーティング・夜景ロケ写真</span></h1>
+        <p class="hero__p"><span class="en" lang="en">The world capital of car culture. Get your build photographed at the legendary Daikoku Futo Parking Area, the modern neon lights of Minato Mirai, and industrial port backdrops across Yokohama Bay.</span><span class="ja" lang="ja">世界中のカーガイが集う聖地「大黒PA」、みなとみらいの洗練されたイルミネーション、本牧埠頭の重厚な工業港湾。横浜ならではのドラマチックな世界観で愛車を撮影します。</span></p>
+        <p class="hero__links">
+          <a class="link link--strong" href="https://ig.me/m/migumadrigal" target="_blank" rel="noopener">
+            <span class="en" lang="en">Message me on Instagram</span><span class="ja" lang="ja">InstagramのDMで相談する</span>
+          </a>
+          <a class="link" href="#spots">
+            <span class="en" lang="en">Where we shoot</span><span class="ja" lang="ja">撮影スポット</span>
+          </a>
         </p>
+      </div>
+    </section>
 
-        <div class="location-cta-group reveal reveal-delay-4">
-          <a href="#booking" class="btn btn-primary">
-            <span lang="en">Book Yokohama Shoot</span>
-            <span lang="ja" class="lang-hide">横浜で撮影を予約する</span>
+    <section class="spots" id="spots">
+      <p class="label"><span class="en" lang="en">Where we shoot</span><span class="ja" lang="ja">撮影スポット</span></p>
+      <h2 class="statement statement--sm"><span class="en" lang="en">Iconic Yokohama &amp; Daikoku Spots</span><span class="ja" lang="ja">横浜の代表的な撮影ロケーション</span></h2>
+      <ol class="spots__list">
+        <li class="spot">
+          <span class="spot__no" aria-hidden="true">01</span>
+          <h3 class="spot__name"><span class="en" lang="en">Daikoku Futo Parking Area (PA)</span><span class="ja" lang="ja">大黒ふ頭パーキングエリア</span></h3>
+          <p class="spot__about"><span class="en" lang="en">The holy grail of JDM and exotic automotive meets with the iconic spiral ramp overhead and vibrant night atmosphere.</span><span class="ja" lang="ja">巨大なループ橋の照明と熱気あるミーティングの空気感を閉じ込める、世界随一の車文化の舞台。</span></p>
+          <p class="spot__best"><span class="label"><span class="en" lang="en">Best time</span><span class="ja" lang="ja">おすすめの時間帯</span></span> <span class="en" lang="en">Fri/Sat Night &amp; Sun Morning</span><span class="ja" lang="ja">金・土の夜、日曜の朝</span></p>
+        </li>
+        <li class="spot">
+          <span class="spot__no" aria-hidden="true">02</span>
+          <h3 class="spot__name"><span class="en" lang="en">Minato Mirai Coastal Waterfront</span><span class="ja" lang="ja">みなとみらい臨海ウォーターフロント</span></h3>
+          <p class="spot__about"><span class="en" lang="en">Reflections of Landmark Tower, illuminated Ferris wheel, and sleek coastal roads around Yokohama Port.</span><span class="ja" lang="ja">ランドマークタワーや観覧車の光がボディに映り込む、都会的でラグジュアリーな夜間ロケーション。</span></p>
+          <p class="spot__best"><span class="label"><span class="en" lang="en">Best time</span><span class="ja" lang="ja">おすすめの時間帯</span></span> <span class="en" lang="en">Blue Hour &amp; Night</span><span class="ja" lang="ja">日没後〜夜</span></p>
+        </li>
+        <li class="spot">
+          <span class="spot__no" aria-hidden="true">03</span>
+          <h3 class="spot__name"><span class="en" lang="en">Honmoku Industrial Docks &amp; Overpasses</span><span class="ja" lang="ja">本牧埠頭・高架下インダストリアル</span></h3>
+          <p class="spot__about"><span class="en" lang="en">High-contrast industrial geometry with cargo cranes, wide tarmac, and deep shadows for bold aggressive styling.</span><span class="ja" lang="ja">無骨なクレーンやコンテナが並ぶ埠頭。愛車の力強いフォルムを強調する硬派なスポット。</span></p>
+          <p class="spot__best"><span class="label"><span class="en" lang="en">Best time</span><span class="ja" lang="ja">おすすめの時間帯</span></span> <span class="en" lang="en">Twilight / Night</span><span class="ja" lang="ja">夕暮れ〜夜</span></p>
+        </li>
+      </ol>
+    </section>
+
+    <section class="packages" id="pricing">
+      <p class="label"><span class="en" lang="en">Packages</span><span class="ja" lang="ja">プラン</span></p>
+      <h2 class="statement statement--sm">
+        <span class="en" lang="en">Three packages, from ¥10,000. No hidden costs.</span>
+        <span class="ja" lang="ja"><span class="nb">プランは3つ、¥10,000から。</span><span class="nb">追加費用なし。</span></span>
+      </h2>
+
+      <ul class="plans">
+        <li class="plan">
+          <h3 class="plan__name"><span class="en" lang="en">Rolling Shots</span><span class="ja" lang="ja">ローリング撮影</span></h3>
+          <p class="plan__what">
+            <span class="en" lang="en">Your car in motion, plus parked photos · 1.5 hours · 20 edited photos.</span>
+            <span class="ja" lang="ja">走行中の愛車を撮影、停車写真も含む・撮影1.5時間・編集済み写真20枚。</span>
+          </p>
+          <p class="plan__price">¥40,000</p>
+          <a class="link plan__book" href="#contact" data-service="rolling"><span class="en" lang="en">Book this</span><span class="ja" lang="ja">予約する</span></a>
+        </li>
+        <li class="plan">
+          <h3 class="plan__name"><span class="en" lang="en">Standard</span><span class="ja" lang="ja">スタンダード</span></h3>
+          <p class="plan__what">
+            <span class="en" lang="en">2 locations · 1 hour · 15 edited photos. Outside, inside, wheels and engine.</span>
+            <span class="ja" lang="ja">ロケーション2か所・撮影1時間・編集済み写真15枚。外装・内装・ホイール・エンジン。</span>
+          </p>
+          <p class="plan__price">¥25,000</p>
+          <a class="link plan__book" href="#contact" data-service="standard"><span class="en" lang="en">Book this</span><span class="ja" lang="ja">予約する</span></a>
+        </li>
+        <li class="plan">
+          <h3 class="plan__name"><span class="en" lang="en">Basic</span><span class="ja" lang="ja">ベーシック</span></h3>
+          <p class="plan__what">
+            <span class="en" lang="en">1 location · 30 minutes · 5 edited photos. Great for your first shoot.</span>
+            <span class="ja" lang="ja">ロケーション1か所・撮影30分・編集済み写真5枚。初めての撮影におすすめ。</span>
+          </p>
+          <p class="plan__price">¥10,000</p>
+          <a class="link plan__book" href="#contact" data-service="basic"><span class="en" lang="en">Book this</span><span class="ja" lang="ja">予約する</span></a>
+        </li>
+      </ul>
+
+      <p class="packages__other">
+        <span class="en" lang="en">Tours, rentals, events, shops — tell me what you need and I’ll quote it.</span>
+        <span class="ja" lang="ja">ツアー・レンタカー・イベント・ショップの方は、内容をお聞きしてお見積もりします。</span>
+        <a class="link" href="#contact" data-service="other"><span class="en" lang="en">Ask for a quote</span><span class="ja" lang="ja">見積もりを依頼する</span></a>
+      </p>
+      <p class="packages__fine">
+        <span class="en" lang="en">Not happy with the photos? Free reshoot or full refund. Heavy rain on the day? We move it, no fee. Photos arrive in a private online gallery.</span>
+        <span class="ja" lang="ja">仕上がりにご満足いただけない場合は、無料で再撮影または全額返金。悪天候の場合は無料で日程変更。写真はプライベートオンラインギャラリーで納品します。</span>
+      </p>
+    </section>
+
+    <section class="faq" id="faq">
+      <p class="label"><span class="en" lang="en">Questions</span><span class="ja" lang="ja">よくあるご質問</span></p>
+      <h2 class="statement statement--sm"><span class="en" lang="en">Yokohama Car Photoshoot FAQ</span><span class="ja" lang="ja">横浜撮影に関するFAQ</span></h2>
+      <dl class="faq__list">
+        <div class="faq__item">
+          <dt><span class="en" lang="en">When is Daikoku PA best for photography?</span><span class="ja" lang="ja">大黒PAでの撮影に一番おすすめの時間帯はいつですか？</span></dt>
+          <dd><span class="en" lang="en">Friday and Saturday nights (20:00 - 23:00) offer the most vibrant car culture scenes, while Sunday mornings offer peaceful golden sunlight for clean solo staging.</span><span class="ja" lang="ja">金曜・土曜の夜（20:00〜23:00）は世界観溢れる熱気があり、日曜の朝は落ち着いた光の中で美しいソロ撮影が可能です。</span></dd>
+        </div>
+        <div class="faq__item">
+          <dt><span class="en" lang="en">Are travel fees charged for Yokohama?</span><span class="ja" lang="ja">横浜・大黒エリアへの出張費はかかりますか？</span></dt>
+          <dd><span class="en" lang="en">Yokohama is part of our primary service area, meaning zero surprise travel surcharges for scheduled bookings!</span><span class="ja" lang="ja">横浜・大黒エリアは通常出張対応エリア内のため、不当な追加出張料金はかかりません。</span></dd>
+        </div>
+      </dl>
+    </section>
+
+    <section class="contact" id="contact">
+      <p class="label"><span class="en" lang="en">Contact</span><span class="ja" lang="ja">お問い合わせ</span></p>
+      <h2 class="statement statement--sm"><span class="en" lang="en">Reserve your Yokohama shoot.</span><span class="ja" lang="ja">横浜で撮影を予約する</span></h2>
+      <div class="contact__grid">
+        <div class="contact__direct">
+          <a class="contact__dm" href="https://ig.me/m/migumadrigal" target="_blank" rel="noopener">
+            <span class="en" lang="en">Message @migumadrigal on Instagram</span>
+            <span class="ja" lang="ja">Instagramで @migumadrigal にDM</span>
           </a>
-          <a href="#spots" class="btn btn-secondary">
-            <span lang="en">Explore Best Spots</span>
-            <span lang="ja" class="lang-hide">おすすめ撮影スポット</span>
-          </a>
-        </div>
-      </div>
-    </section>
-
-    <!-- Iconic Spots -->
-    <section id="spots" class="spots-section">
-      <div class="container">
-        <div class="section-header reveal">
-          <span class="section-label">
-            <span lang="en">Top Locations</span>
-            <span lang="ja" class="lang-hide">厳選スポット</span>
-          </span>
-          <h2 class="section-title">
-            <span lang="en">Iconic Yokohama & Daikoku Spots</span>
-            <span lang="ja" class="lang-hide">横浜の代表的な撮影ロケーション</span>
-          </h2>
+          <p class="body">
+            <span class="en" lang="en">Send your car and the date you want. I reply fast.</span>
+            <span class="ja" lang="ja">車種と希望日を送ってください。すぐに返信します。</span>
+          </p>
+          <p class="body"><a class="link" href="mailto:miguelmadrigalwork@gmail.com">miguelmadrigalwork@gmail.com</a></p>
         </div>
 
-        <div class="spots-grid">
-          <!-- Spot 1: Daikoku PA -->
-          <div class="spot-card reveal">
-            <div class="spot-card-header">
-              <span class="spot-number">01</span>
-              <span class="spot-card-tag">Culture / Legend</span>
-            </div>
-            <h3 class="spot-card-title">
-              <span lang="en">Daikoku Futo Parking Area (PA)</span>
-              <span lang="ja" class="lang-hide">大黒ふ頭パーキングエリア</span>
-            </h3>
-            <p class="spot-card-desc">
-              <span lang="en">The holy grail of JDM and exotic automotive meets with the iconic spiral ramp overhead and vibrant night atmosphere.</span>
-              <span lang="ja" class="lang-hide">巨大なループ橋の照明と熱気あるミーティングの空気感を閉じ込める、世界随一の車文化の舞台。</span>
-            </p>
-            <div class="spot-card-meta">
-              <span>⏱ Best: Fri/Sat Night & Sun Morning</span>
-              <span>📸 Meets & Stills</span>
-            </div>
+        <form class="form" id="book-form" novalidate>
+          <input class="hp" type="text" name="company" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <div class="field">
+            <label for="f-name"><span class="en" lang="en">Name</span><span class="ja" lang="ja">お名前</span></label>
+            <input id="f-name" name="name" type="text" autocomplete="name" required>
           </div>
-
-          <!-- Spot 2: Minato Mirai & Bay Bridge -->
-          <div class="spot-card reveal reveal-delay-1">
-            <div class="spot-card-header">
-              <span class="spot-number">02</span>
-              <span class="spot-card-tag">Modern / Luxury</span>
-            </div>
-            <h3 class="spot-card-title">
-              <span lang="en">Minato Mirai Coastal Waterfront</span>
-              <span lang="ja" class="lang-hide">みなとみらい臨海ウォーターフロント</span>
-            </h3>
-            <p class="spot-card-desc">
-              <span lang="en">Reflections of Landmark Tower, illuminated Ferris wheel, and sleek coastal roads around Yokohama Port.</span>
-              <span lang="ja" class="lang-hide">ランドマークタワーや観覧車の光がボディに映り込む、都会的でラグジュアリーな夜間ロケーション。</span>
-            </p>
-            <div class="spot-card-meta">
-              <span>⏱ Best: Blue Hour & Night</span>
-              <span>📸 Static & Staged</span>
-            </div>
+          <div class="field">
+            <label for="f-email"><span class="en" lang="en">Email</span><span class="ja" lang="ja">メールアドレス</span></label>
+            <input id="f-email" name="email" type="email" autocomplete="email" inputmode="email" required>
           </div>
-
-          <!-- Spot 3: Honmoku Industrial Pier -->
-          <div class="spot-card reveal reveal-delay-2">
-            <div class="spot-card-header">
-              <span class="spot-number">03</span>
-              <span class="spot-card-tag">Industrial / Moody</span>
-            </div>
-            <h3 class="spot-card-title">
-              <span lang="en">Honmoku Industrial Docks & Overpasses</span>
-              <span lang="ja" class="lang-hide">本牧埠頭・高架下インダストリアル</span>
-            </h3>
-            <p class="spot-card-desc">
-              <span lang="en">High-contrast industrial geometry with cargo cranes, wide tarmac, and deep shadows for bold aggressive styling.</span>
-              <span lang="ja" class="lang-hide">無骨なクレーンやコンテナが並ぶ埠頭。愛車の力強いフォルムを強調する硬派なスポット。</span>
-            </p>
-            <div class="spot-card-meta">
-              <span>⏱ Best: Twilight / Night</span>
-              <span>📸 Details & Rolling</span>
-            </div>
+          <div class="field">
+            <label for="f-service"><span class="en" lang="en">Package</span><span class="ja" lang="ja">プラン</span></label>
+            <select id="f-service" name="service">
+              <option value="" data-en="Choose…" data-ja="選択してください…">Choose…</option>
+              <option value="basic" data-en="Basic — ¥10,000" data-ja="ベーシック — ¥10,000">Basic — ¥10,000</option>
+              <option value="standard" data-en="Standard — ¥25,000" data-ja="スタンダード — ¥25,000">Standard — ¥25,000</option>
+              <option value="rolling" data-en="Rolling Shots — ¥40,000" data-ja="ローリング撮影 — ¥40,000">Rolling Shots — ¥40,000</option>
+              <option value="other" data-en="Business / something else" data-ja="法人・その他">Business / something else</option>
+            </select>
           </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Pricing Section -->
-    <section id="pricing" class="pricing" style="padding-top: 120px;">
-      <div class="container">
-        <div class="pricing-header reveal reveal-up">
-          <span class="section-label">
-            <span lang="en">Packages</span>
-            <span lang="ja" class="lang-hide">料金システム</span>
-          </span>
-          <h2 class="section-title" lang="en">Services & Rates</h2>
-          <h2 class="section-title" lang="ja" class="lang-hide">サービス ＆ 料金プラン</h2>
-          
-    <!-- Services & What I Do Section -->
-    <section id="pricing" class="pricing" style="padding-top: 120px;">
-      <div class="container">
-        <div class="pricing-header reveal reveal-up">
-          <span class="section-label">
-            <span lang="en">What I Do</span>
-            <span lang="ja" class="lang-hide">サービス内容</span>
-          </span>
-          <h2 class="section-title" lang="en">Yokohama Automotive Photography & Retainers</h2>
-          <h2 class="section-title" lang="ja" class="lang-hide">横浜 撮影サービス ＆ 定期コンテンツ制作</h2>
-          
-          <p class="section-subtitle" lang="en">From one-off private sessions and rolling tracking shots across Yokohama & Daikoku PA, to dedicated listing features and monthly creative retainers for dealerships & exporters.</p>
-          <p class="section-subtitle lang-hide" lang="ja">横浜・大黒PAでの単発プライベート撮影やベイブリッジ走行写真から、車両売却用の出品撮影、ショップ・輸出業者向けの月額定期コンテンツ制作まで対応いたします。</p>
-        </div>
-
-        <div class="pricing-grid">
-          <!-- Card 1: Private Shoots & Motion -->
-          <div class="pricing-card reveal reveal-up">
-
-            <div class="pricing-icon">
-              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" stroke="currentColor">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M6.827 6.175A2.31 2.31 0 0 1 5.186 7.23c-.38.054-.757.112-1.134.175C2.999 7.58 2.25 8.507 2.25 9.574V18a2.25 2.25 0 0 0 2.25 2.25h15A2.25 2.25 0 0 0 21.75 18V9.574c0-1.067-.75-1.994-1.802-2.169a47.865 47.865 0 0 0-1.134-.175 2.31 2.31 0 0 1-1.64-1.055l-.822-1.316A2.192 2.192 0 0 0 14.512 4H9.488c-.535 0-1.046.262-1.352.702l-.822 1.316Z" />
-                <path stroke-linecap="round" stroke-linejoin="round" d="M12 16.5a3.75 3.75 0 1 0 0-7.5 3.75 3.75 0 0 0 0 7.5Z" />
-              </svg>
-            </div>
-            
-            <h3 lang="en">Private Shoots & Motion</h3>
-            <h3 lang="ja" class="lang-hide">プライベート撮影 ＆ 走行写真</h3>
-            
-            <span class="price-note" lang="en">One-Time Private Sessions</span>
-            <span class="price-note lang-hide" lang="ja">単発プライベート撮影</span>
-            
-            <!-- Features EN -->
-            <ul class="pricing-features" lang="en">
-              <li>
-                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m4.5 12.75 6 6 9-13.5"/></svg>
-                Photo stills at curated Yokohama spots (Minato Mirai, Daikoku PA, Red Brick) or your location
-              </li>
-              <li>
-                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m4.5 12.75 6 6 9-13.5"/></svg>
-                High-speed Baybridge & Wangan highway rolling tracking shots with chase car
-              </li>
-              <li>
-                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m4.5 12.75 6 6 9-13.5"/></svg>
-                Complete exterior angles, interior details, wheels & engine bay
-              </li>
-              <li>
-                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m4.5 12.75 6 6 9-13.5"/></svg>
-                Signature color grading & high-res private gallery download
-              </li>
-            </ul>
-
-            <!-- Features JP -->
-            <ul class="pricing-features lang-hide" lang="ja">
-              <li>
-                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m4.5 12.75 6 6 9-13.5"/></svg>
-                横浜厳選スポット（みなとみらい、大黒PA、赤レンガ倉庫など）での静止画撮影
-              </li>
-              <li>
-                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m4.5 12.75 6 6 9-13.5"/></svg>
-                チェイスカーを使用した横浜ベイブリッジ・湾岸線での迫力ある走行写真（ローリング）
-              </li>
-              <li>
-                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m4.5 12.75 6 6 9-13.5"/></svg>
-                外装アングル・内装ディテール・ホイール・エンジンルーム等の精密撮影
-              </li>
-              <li>
-                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m4.5 12.75 6 6 9-13.5"/></svg>
-                専用カラーグレーディング仕上げ ＆ 高解像度データ納品
-              </li>
-            </ul>
-            
-            <div class="card-actions">
-              <a href="#contact" class="btn btn-outline" data-service="private-shoot">
-                <span lang="en">Book Private Shoot</span>
-                <span lang="ja" class="lang-hide">プライベート撮影を相談</span>
-              </a>
-              <a href="https://instagram.com/migumadrigal" target="_blank" rel="noopener" class="card-insta-link">
-                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
-                <span>DM @migumadrigal</span>
-              </a>
-            </div>
+          <div class="field">
+            <label for="f-msg"><span class="en" lang="en">Your car and what you have in mind</span><span class="ja" lang="ja">車種・撮影のご希望</span></label>
+            <textarea id="f-msg" name="message" rows="4" required></textarea>
           </div>
-
-          <!-- Card 2: For Sale & Listing Features -->
-          <div class="pricing-card reveal reveal-up reveal-delay-1">
-
-            <div class="pricing-icon">
-              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75 11.25 15 15 9.75M21 12c0 1.268-.63 2.39-1.593 3.068a3.745 3.745 0 0 1-1.043 3.296 3.745 3.745 0 0 1-3.296 1.043A3.745 3.745 0 0 1 12 21c-1.268 0-2.39-.63-3.068-1.593a3.746 3.746 0 0 1-3.296-1.043 3.745 3.745 0 0 1-1.043-3.296A3.745 3.745 0 0 1 3 12c0-1.268.63-2.39 1.593-3.068a3.745 3.745 0 0 1 1.043-3.296 3.746 3.746 0 0 1 3.296-1.043A3.746 3.746 0 0 1 12 3c1.268 0 2.39.63 3.068 1.593a3.746 3.746 0 0 1 3.296 1.043 3.746 3.746 0 0 1 1.043 3.296A3.745 3.745 0 0 1 21 12Z" />
-              </svg>
-            </div>
-            
-            <h3 lang="en">Vehicle Sale & Listings</h3>
-            <h3 lang="ja" class="lang-hide">車両売却・出品用撮影</h3>
-            
-            <span class="price-note" lang="en">Auction & Marketplace Features</span>
-            <span class="price-note lang-hide" lang="ja">売却・オークション用</span>
-            
-            <!-- Features EN -->
-            <ul class="pricing-features" lang="en">
-              <li>
-                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m4.5 12.75 6 6 9-13.5"/></svg>
-                Complete multi-angle walkaround for Bring a Trailer, Goo-net, Yahoo Auctions, or private sale
-              </li>
-              <li>
-                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m4.5 12.75 6 6 9-13.5"/></svg>
-                Clean, honest coverage showcasing true paint finish, aftermarket mods & interior wear
-              </li>
-              <li>
-                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m4.5 12.75 6 6 9-13.5"/></svg>
-                High-trust presentation that attracts serious domestic & international collectors
-              </li>
-              <li>
-                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m4.5 12.75 6 6 9-13.5"/></svg>
-                Fast-track editing turnaround to get your listing live immediately
-              </li>
-            </ul>
-
-            <!-- Features JP -->
-            <ul class="pricing-features lang-hide" lang="ja">
-              <li>
-                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m4.5 12.75 6 6 9-13.5"/></svg>
-                ヤフオク、Goo-net、Bring a Trailer、個人売買向けの全方位写真
-              </li>
-              <li>
-                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m4.5 12.75 6 6 9-13.5"/></svg>
-                塗装の質感・カスタムパーツ・内装の使用感・機関部を透明性高く鮮明に描写
-              </li>
-              <li>
-                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m4.5 12.75 6 6 9-13.5"/></svg>
-                国内外のバイヤーに信頼感を与え、最高値での売却をサポート
-              </li>
-              <li>
-                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m4.5 12.75 6 6 9-13.5"/></svg>
-                出品スケジュールに合わせた迅速なスピード納品対応
-              </li>
-            </ul>
-            
-            <div class="card-actions">
-              <a href="#contact" class="btn btn-outline" data-service="for-sale">
-                <span lang="en">Inquire Listing Shoot</span>
-                <span lang="ja" class="lang-hide">出品撮影を相談</span>
-              </a>
-              <a href="https://instagram.com/migumadrigal" target="_blank" rel="noopener" class="card-insta-link">
-                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
-                <span>DM @migumadrigal</span>
-              </a>
-            </div>
-          </div>
-
-          <!-- Card 3: Monthly Retainers & Dealership Content (Featured) -->
-          <div class="pricing-card is-featured reveal reveal-up reveal-delay-2">
-
-            <span class="pricing-badge" lang="en">Monthly Partner</span>
-            <span class="pricing-badge lang-hide" lang="ja">定期・企業向け</span>
-
-            <div class="pricing-icon" style="color: var(--color-accent);">
-              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M6.75 3v2.25M17.25 3v2.25M3 18.75V7.5a2.25 2.25 0 0 1 2.25-2.25h13.5A2.25 2.25 0 0 1 21 7.5v11.25m-18 0A2.25 2.25 0 0 0 5.25 21h13.5A2.25 2.25 0 0 0 21 18.75m-18 0v-7.5A2.25 2.25 0 0 1 5.25 9h13.5A2.25 2.25 0 0 1 21 11.25v7.5m-9-6h.008v.008H12v-.008ZM12 15h.008v.008H12V15Zm0 2.25h.008v.008H12v-.008ZM9.75 15h.008v.008H9.75V15Zm0 2.25h.008v.008H9.75v-.008ZM7.5 15h.008v.008H7.5V15Zm0 2.25h.008v.008H7.5v-.008Zm6.75-4.5h.008v.008h-.008v-.008Zm0 2.25h.008v.008h-.008V15Zm0 2.25h.008v.008h-.008v-.008Zm2.25-4.5h.008v.008H16.5v-.008Zm0 2.25h.008v.008H16.5V15Z" />
-              </svg>
-            </div>
-            
-            <h3 lang="en">Monthly Retainers & Dealers</h3>
-            <h3 lang="ja" class="lang-hide">定期撮影 ＆ ショップ・輸出業者向け</h3>
-            
-            <span class="price-note" lang="en">Ongoing Creative Partnership</span>
-            <span class="price-note lang-hide" lang="ja">月額・定期コンテンツ制作</span>
-            
-            <!-- Features EN -->
-            <ul class="pricing-features" lang="en">
-              <li>
-                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m4.5 12.75 6 6 9-13.5"/></svg>
-                Monthly recurring content shoots for car dealerships, exporters & tuning shops
-              </li>
-              <li>
-                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m4.5 12.75 6 6 9-13.5"/></svg>
-                Fresh inventory showcase photography + 4K vertical Reels for Instagram & TikTok
-              </li>
-              <li>
-                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m4.5 12.75 6 6 9-13.5"/></svg>
-                Priority scheduling for new arrivals & dedicated fast delivery turnaround
-              </li>
-              <li>
-                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m4.5 12.75 6 6 9-13.5"/></svg>
-                Builds high-end international brand prestige and drives daily customer inquiries
-              </li>
-            </ul>
-
-            <!-- Features JP -->
-            <ul class="pricing-features lang-hide" lang="ja">
-              <li>
-                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m4.5 12.75 6 6 9-13.5"/></svg>
-                カーディーラー、輸出業者、チューニングショップ向けの月額定期撮影
-              </li>
-              <li>
-                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m4.5 12.75 6 6 9-13.5"/></svg>
-                新着入庫車両のカタログ用写真 ＋ SNS用4K縦型リール動画制作
-              </li>
-              <li>
-                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m4.5 12.75 6 6 9-13.5"/></svg>
-                新規入庫に合わせた優先スケジュール ＆ 専属スピード納品
-              </li>
-              <li>
-                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m4.5 12.75 6 6 9-13.5"/></svg>
-                海外・国内へのブランド価値を高め、問い合わせと成約率を最大化
-              </li>
-            </ul>
-            
-            <div class="card-actions">
-              <a href="#contact" class="btn btn-accent" data-service="retainer">
-                <span lang="en">Discuss Monthly Retainer</span>
-                <span lang="ja" class="lang-hide">定期契約のご相談</span>
-              </a>
-              <a href="https://instagram.com/migumadrigal" target="_blank" rel="noopener" class="card-insta-link">
-                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
-                <span>DM @migumadrigal</span>
-              </a>
-            </div>
-          </div>
-        </div>
-
-        <!-- Instagram Direct DM Quick Connect Banner -->
-        <div class="insta-quick-inquire reveal reveal-up">
-          <div class="insta-quick-inquire-content">
-            <div class="insta-avatar-badge">
-              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
-            </div>
-            <div class="insta-quick-inquire-text">
-              <h4 lang="en">Ready to Shoot or Want to Partner?</h4>
-              <h4 lang="ja" class="lang-hide">撮影のご依頼・定期パートナーのご相談</h4>
-              <p lang="en">Send a quick DM on Instagram with your car details, listing timeline, or business needs for the fastest response.</p>
-              <p lang="ja" class="lang-hide">愛車の撮影、車両売却、ショップの月額定期撮影など、InstagramのDM（<strong>@migumadrigal</strong>）にてお気軽にご連絡ください！</p>
-            </div>
-            <a href="https://instagram.com/migumadrigal" target="_blank" rel="noopener" class="btn-insta-dm">
-              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
-              <span>DM @migumadrigal</span>
-            </a>
-          </div>
-        </div>
-
-        <div class="pricing-custom reveal">
-          <p lang="en">Looking for track days, private events, or commercial media campaigns?</p>
-          <p lang="ja" class="lang-hide">サーキット・走行会、イベント撮影、その他メディア案件などをお探しですか？</p>
-          
-          <a href="#contact">
-            <span lang="en">Get in Touch →</span>
-            <span lang="ja" class="lang-hide">お問い合わせはこちら →</span>
-          </a>
-        </div>
-      </div>
-    </section>
-
-    <!-- FAQ Section -->
-    <section id="faq" class="faq-section">
-      <div class="container">
-        <div class="section-header reveal">
-          <span class="section-label">
-            <span lang="en">Common Questions</span>
-            <span lang="ja" class="lang-hide">よくあるご質問</span>
-          </span>
-          <h2 class="section-title">
-            <span lang="en">Yokohama Car Photoshoot FAQ</span>
-            <span lang="ja" class="lang-hide">横浜撮影に関するFAQ</span>
-          </h2>
-        </div>
-
-        <div class="faq-grid">
-          <div class="faq-card reveal">
-            <div class="faq-question">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
-              <div>
-                <span lang="en">When is Daikoku PA best for photography?</span>
-                <span lang="ja" class="lang-hide">大黒PAでの撮影に一番おすすめの時間帯はいつですか？</span>
-              </div>
-            </div>
-            <div class="faq-answer">
-              <span lang="en">Friday and Saturday nights (20:00 - 23:00) offer the most vibrant car culture scenes, while Sunday mornings offer peaceful golden sunlight for clean solo staging.</span>
-              <span lang="ja" class="lang-hide">金曜・土曜の夜（20:00〜23:00）は世界観溢れる熱気があり、日曜の朝は落ち着いた光の中で美しいソロ撮影が可能です。</span>
-            </div>
-          </div>
-
-          <div class="faq-card reveal reveal-delay-1">
-            <div class="faq-question">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
-              <div>
-                <span lang="en">Are travel fees charged for Yokohama?</span>
-                <span lang="ja" class="lang-hide">横浜・大黒エリアへの出張費はかかりますか？</span>
-              </div>
-            </div>
-            <div class="faq-answer">
-              <span lang="en">Yokohama is part of our primary service area, meaning zero surprise travel surcharges for scheduled bookings!</span>
-              <span lang="ja" class="lang-hide">横浜・大黒エリアは通常出張対応エリア内のため、不当な追加出張料金はかかりません。</span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Booking & Inquiry Section -->
-    <section id="booking" class="contact" style="border-top: 1px solid var(--color-border-dark);">
-      <div class="container">
-        <div class="contact-grid">
-          
-          <div class="contact-info reveal reveal-right">
-            <span class="section-label">
-              <span lang="en">Bookings & Inquiries</span>
-              <span lang="ja" class="lang-hide">予約・お問い合わせ</span>
-            </span>
-            
-            <h2 class="section-title" lang="en">Reserve Your Yokohama Shoot.</h2>
-            <h2 class="section-title" lang="ja" class="lang-hide">横浜での撮影セッションを予約する</h2>
-            
-            <p class="contact-description" lang="en">Ready to capture your car in Yokohama or Daikoku PA? Send an inquiry below, email directly, or reach out via Instagram DM for the fastest response and route planning.</p>
-            <p class="contact-description lang-hide" lang="ja">横浜や大黒PAでの撮影をご希望ですか？下記のフォーム、メール、またはInstagramのDMよりお気軽にお問い合わせください。</p>
-
-            <div class="contact-insta-dm reveal reveal-up">
-              <span class="insta-dm-tag" lang="en">⚡ Fast Response</span>
-              <span class="insta-dm-tag lang-hide" lang="ja">⚡ 最速返信</span>
-              <a href="https://ig.me/m/migumadrigal" target="_blank" class="insta-dm-card">
-                <div class="insta-dm-avatar-container">
-                  <img src="assets/images/miguel-avatar.jpg" alt="Miguel Madrigal Profile Picture" class="insta-dm-avatar">
-                </div>
-                <div class="insta-dm-text">
-                  <h4 lang="en">DM @migumadrigal on Instagram</h4>
-                  <h4 lang="ja" class="lang-hide">Instagram @migumadrigal にDMを送る</h4>
-                  <p lang="en">Send a direct message on Instagram for fast scheduling and custom route planning.</p>
-                  <p lang="ja" class="lang-hide">InstagramのDMから直接お問い合わせいただけます。撮影スケジュールやご要望など、お気軽にご連絡ください。</p>
-                </div>
-                <div class="insta-dm-arrow">
-                  <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
-                  </svg>
-                </div>
-              </a>
-            </div>
-            
-            <div class="contact-details">
-              <div class="contact-detail">
-                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" stroke="currentColor">
-                  <path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 0 1-2.25 2.25h-15a2.25 2.25 0 0 1-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0 0 19.5 4.5h-15a2.25 2.25 0 0 0-2.25 2.25m19.5 0v.243a2.25 2.25 0 0 1-1.07 1.916l-7.5 4.615a2.25 2.25 0 0 1-2.36 0L3.32 8.91a2.25 2.25 0 0 1-1.07-1.916V6.75" />
-                </svg>
-                <a href="mailto:miguelmadrigalwork@gmail.com">miguelmadrigalwork@gmail.com</a>
-              </div>
-              
-              <div class="contact-detail">
-                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" stroke="currentColor">
-                  <path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z" />
-                  <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1 1 15 0Z" />
-                </svg>
-                <span lang="en">Yokohama & Greater Tokyo, Japan</span>
-                <span lang="ja" class="lang-hide">日本、神奈川県横浜市・東京都</span>
-              </div>
-            </div>
-          </div>
-
-          <div class="contact-form-container reveal reveal-left reveal-delay-1">
-            <form id="contact-form" class="contact-form" novalidate>
-              <div class="form-row">
-                <div class="form-group">
-                  <label for="contact-name" lang="en">Name *</label>
-                  <label for="contact-name" lang="ja" class="lang-hide">お名前 *</label>
-                  <input type="text" id="contact-name" name="name" required placeholder="John Doe">
-                </div>
-
-                <div class="form-group">
-                  <label for="contact-email" lang="en">Email *</label>
-                  <label for="contact-email" lang="ja" class="lang-hide">メールアドレス *</label>
-                  <input type="email" id="contact-email" name="email" required placeholder="john@example.com">
-                </div>
-              </div>
-
-              <div class="form-group">
-                <label for="contact-service" lang="en">Desired Service / Project Type</label>
-                <label for="contact-service" lang="ja" class="lang-hide">ご希望のサービス・撮影種別</label>
-                <select id="contact-service" name="service">
-                  <option value="" lang="en">Select a service...</option>
-                  <option value="" lang="ja" class="lang-hide">選択してください...</option>
-                  <option value="private-shoot">Private Car Shoot / Rolling Shots (プライベート撮影・走行写真)</option>
-                  <option value="for-sale">Car Sale / Auction Listing Coverage (車両売却・出品用撮影)</option>
-                  <option value="retainer">Monthly Retainer for Dealership / Exporter (定期撮影・ショップ/輸出業者向け)</option>
-                  <option value="commercial-other">Commercial / Event / Other (商業案件・イベント・その他)</option>
-                </select>
-              </div>
-
-              <div class="form-group">
-                <label for="contact-message" lang="en">Car Model & Preferred Yokohama Locations *</label>
-                <label for="contact-message" lang="ja" class="lang-hide">車種・希望ロケーション・日程 *</label>
-                <textarea id="contact-message" name="message" rows="5" required placeholder="Make, model, desired spots (e.g. Daikoku PA, Minato Mirai), timing..."></textarea>
-              </div>
-
-              <button type="submit" class="btn btn-accent">
-                <span lang="en">Send Inquiry</span>
-                <span lang="ja" class="lang-hide">問い合わせを送信</span>
-                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
-              </button>
-            </form>
-
-            <div class="form-success">
-              <div class="form-success-icon">
-                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
-              </div>
-              <h3 lang="en">Inquiry Received!</h3>
-              <h3 lang="ja" class="lang-hide">送信が完了しました！</h3>
-              <p lang="en">Thank you for reaching out. Miguel will review your Yokohama session details and reply within 24 hours.</p>
-              <p lang="ja" class="lang-hide">お問い合わせありがとうございます。内容を確認のうえ、24時間以内にご連絡いたします。</p>
-            </div>
-          </div>
-          
-        </div>
+          <button class="form__send" type="submit"><span class="en" lang="en">Send</span><span class="ja" lang="ja">送信する</span></button>
+          <p class="form__status" id="form-status" role="status" hidden></p>
+        </form>
       </div>
     </section>
   </main>
 
-  <!-- Footer -->
-  <footer class="footer">
-    <div class="container">
-      <div class="footer-locations">
-        <div class="footer-locations-title">
-          <span lang="en">📍 Greater Tokyo & Kanto Service Areas</span>
-          <span lang="ja" class="lang-hide">📍 関東・出張撮影対応エリア</span>
-        </div>
-        <div class="footer-locations-grid">
-          <a href="tokyo.html" class="footer-location-link">
-            <span lang="en">Tokyo & Shuto Expressway</span>
-            <span lang="ja" class="lang-hide">東京・首都高速</span>
-          </a>
-          <a href="yokohama.html" class="footer-location-link">
-            <span lang="en">Yokohama & Daikoku PA</span>
-            <span lang="ja" class="lang-hide">横浜・大黒PA</span>
-          </a>
-          <a href="kamakura.html" class="footer-location-link">
-            <span lang="en">Kamakura & Shonan Coast</span>
-            <span lang="ja" class="lang-hide">鎌倉・湘南海岸</span>
-          </a>
-          <a href="saitama.html" class="footer-location-link">
-            <span lang="en">Saitama & Kan-Etsu Exp</span>
-            <span lang="ja" class="lang-hide">埼玉・関越道</span>
-          </a>
-          <a href="hakone.html" class="footer-location-link">
-            <span lang="en">Hakone & Mt. Fuji Touge</span>
-            <span lang="ja" class="lang-hide">箱根・富士山峠</span>
-          </a>
-          <a href="chiba.html" class="footer-location-link">
-            <span lang="en">Chiba & Aqua-Line</span>
-            <span lang="ja" class="lang-hide">千葉・アクアライン</span>
-          </a>
-        </div>
-      </div>
-
-      <div class="footer-bottom-row">
-        <div class="footer-copyright">
-          <div>&copy; 2026 Miguel Madrigal. All Rights Reserved.</div>
-          <div class="footer-sponsors" style="margin-top: 12px; display: flex; align-items: center; gap: 16px; opacity: 0.7;">
-            <span style="font-size: 0.85em; color: var(--color-grey-muted);">Supported by</span>
-            <!-- Typographic logo for K&F Concept -->
-            <span style="font-weight: 800; font-size: 0.9em; letter-spacing: 0.5px; font-family: 'Inter', sans-serif; color: #fff;">K&F CONCEPT</span>
-            <!-- Typographic logo for PGYTECH -->
-            <span style="font-weight: 900; font-size: 1em; letter-spacing: -0.5px; font-style: italic; font-family: 'Inter', sans-serif; color: #fff;">PGYTECH</span>
-          </div>
-        </div>
-        <div class="footer-links">
-          <a href="https://instagram.com/migumadrigal" target="_blank">Instagram</a>
-          <a href="mailto:miguelmadrigalwork@gmail.com">Email</a>
-        </div>
-      </div>
-    </div>
+  <footer class="foot">
+    <p class="label foot__label"><span class="en" lang="en">Shoot areas</span><span class="ja" lang="ja">撮影エリア</span></p>
+    <ul class="foot__areas" aria-label="Shoot areas">
+      <li><a href="tokyo.html"><span class="en" lang="en">Tokyo</span><span class="ja" lang="ja">東京</span></a></li>
+      <li><a href="yokohama.html"><span class="en" lang="en">Yokohama</span><span class="ja" lang="ja">横浜</span></a></li>
+      <li><a href="kamakura.html"><span class="en" lang="en">Kamakura</span><span class="ja" lang="ja">鎌倉</span></a></li>
+      <li><a href="saitama.html"><span class="en" lang="en">Saitama</span><span class="ja" lang="ja">埼玉</span></a></li>
+      <li><a href="hakone.html"><span class="en" lang="en">Hakone</span><span class="ja" lang="ja">箱根</span></a></li>
+      <li><a href="chiba.html"><span class="en" lang="en">Chiba</span><span class="ja" lang="ja">千葉</span></a></li>
+    </ul>
+    <p class="foot__c">© 2026 Miguel Madrigal · <a href="https://instagram.com/migumadrigal" target="_blank" rel="noopener">Instagram</a></p>
   </footer>
 
-  <script src="https://cdn.jsdelivr.net/gh/mcstudios/glightbox/dist/js/glightbox.min.js"></script>
-  <script src="scripts/main.js"></script>
+  <a class="dock" id="dock" href="https://ig.me/m/migumadrigal" target="_blank" rel="noopener" hidden>
+    <span class="en" lang="en">Message @migumadrigal</span><span class="ja" lang="ja">@migumadrigal にDM</span>
+    <span aria-hidden="true">→</span>
+  </a>
+
+  <script src="scripts/site.js" defer></script>
 </body>
 </html>

@@ -4,3 +4,9 @@ node_modules
 assets/_*
 tools
 photos.config.js
+areas.config.js
+
+# Old photo, thumbnail and video folders: kept in the repo, no longer used by any page.
+assets/images
+assets/thumbnails
+assets/video
