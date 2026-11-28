@@ -88,7 +88,7 @@
        idle -> sending -> sent      (the tick is drawn only after the mail service confirms)
                        -> failed    (button says "Try again", what the visitor typed is kept)        */
   var MSG = {
-    sent: { en: 'Message sent. I’ll reply by email. For a faster answer, DM @migumadrigal.', ja: '送信しました。メールでご返信します。お急ぎの方は @migumadrigal へDMをどうぞ。' },
+    sent: { en: 'Message sent. For a faster answer, DM @migumadrigal.', ja: '送信しました。お急ぎの方は @migumadrigal へDMをどうぞ。' },
     missing: { en: 'Please fill in your name, email and message.', ja: 'お名前・メールアドレス・メッセージをご記入ください。' },
     badEmail: { en: 'That email address doesn’t look right.', ja: 'メールアドレスをご確認ください。' },
     failed: { en: 'Couldn’t send. Please email ' + EMAIL + ' or DM @migumadrigal.', ja: '送信できませんでした。' + EMAIL + ' へのメール、または @migumadrigal へのDMでご連絡ください。' }
