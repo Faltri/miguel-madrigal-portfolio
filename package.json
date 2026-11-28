@@ -1,10 +1,10 @@
 {
   "name": "miguel-madrigal-portfolio",
   "version": "1.0.0",
-  "description": "",
-  "main": "apply_curation.js",
+  "description": "migumadrigal.com — static site. \"npm run photos\" builds the homepage photos from photos.config.js.",
+  "main": "tools/build-photos.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "photos": "node tools/build-photos.js"
   },
   "repository": {
     "type": "git",

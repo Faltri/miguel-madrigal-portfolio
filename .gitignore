@@ -1,9 +1,9 @@
-# OS Files
+# OS files
 .DS_Store
 Thumbs.db
 desktop.ini
 
-# IDEs and Editors
+# Editors
 .vscode/
 .idea/
 *.suo
@@ -12,8 +12,17 @@ desktop.ini
 *.sln
 *.sw?
 
-# Temporary helper scripts
+# Dependencies (install with: npm install)
+node_modules/
+
+# Full-size photo exports and working copies — never committed.
+# Only the web sizes in assets/photos/ go in the repo.
+assets/_*/
+
+# Temporary helper scripts and data dumps
 inspect_*.js
 *.json
 !package.json
+!package-lock.json
+!vercel.json
 !manifest.json

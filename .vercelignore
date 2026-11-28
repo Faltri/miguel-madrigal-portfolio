@@ -1,0 +1,6 @@
+# Not uploaded to the live site.
+_archived
+node_modules
+assets/_*
+tools
+photos.config.js

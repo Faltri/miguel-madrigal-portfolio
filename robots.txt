@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://migumadrigal.com/sitemap.xml
+Sitemap: https://www.migumadrigal.com/sitemap.xml

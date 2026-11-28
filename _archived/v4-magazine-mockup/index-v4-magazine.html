@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <!-- MOCKUP: keep out of search until it replaces index.html -->
+  <meta name="robots" content="noindex, nofollow">
+  <title>Miguel Madrigal | Automotive Photographer Tokyo — Print Magazine mockup (v4)</title>
+  <meta name="description" content="Design mockup: Print Magazine direction for migumadrigal.com.">
+  <meta name="theme-color" content="#0b0c0f">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=IBM+Plex+Mono:wght@400;500&family=Shippori+Mincho+B1:wght@500;800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+
+  <link rel="preload" as="image" href="assets/thumbnails/20260711-DSC09918.webp"
+        imagesrcset="assets/thumbnails/20260711-DSC09918.webp 800w, assets/images/20260711-DSC09918.jpg 1536w"
+        imagesizes="(min-width: 960px) 44vw, 100vw">
+  <link rel="stylesheet" href="styles/magazine.css">
+</head>
+<body class="lang-en">
+
+  <!-- ============ TOP BAR ============ -->
+  <header class="bar" id="bar">
+    <a class="bar__mark" href="#top" aria-label="Miguel Madrigal — top of page">MIGU<span>MADRIGAL</span></a>
+    <nav class="bar__nav" aria-label="Sections">
+      <a href="#features"><span class="en" lang="en">Features</span><span class="ja" lang="ja">特集</span></a>
+      <a href="#garage"><span class="en" lang="en">More shoots</span><span class="ja" lang="ja">作品</span></a>
+      <a href="#about"><span class="en" lang="en">About</span><span class="ja" lang="ja">プロフィール</span></a>
+      <a href="#rates"><span class="en" lang="en">Packages</span><span class="ja" lang="ja">プラン</span></a>
+      <a href="#book"><span class="en" lang="en">Contact</span><span class="ja" lang="ja">お問い合わせ</span></a>
+    </nav>
+    <div class="lang" role="group" aria-label="Language / 言語">
+      <button type="button" class="lang__btn" data-lang="en" aria-pressed="true">EN</button>
+      <button type="button" class="lang__btn" data-lang="ja" aria-pressed="false" lang="ja">日本語</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============ COVER ============ -->
+    <section class="cover" id="top">
+      <figure class="cover__photo">
+        <img src="assets/thumbnails/20260711-DSC09918.webp"
+             srcset="assets/thumbnails/20260711-DSC09918.webp 800w, assets/images/20260711-DSC09918.jpg 1536w"
+             sizes="(min-width: 960px) 44vw, 100vw"
+             width="1536" height="2048" fetchpriority="high"
+             alt="Porsche 935 K3 parked under neon storefront signs in Shinjuku, Tokyo — photo by Miguel Madrigal">
+      </figure>
+
+      <div class="cover__body">
+        <div class="cover__head">
+          <p class="issue">
+            <span class="en" lang="en">Vol.04 — Winter 2026 — Tokyo car culture</span>
+            <span class="ja" lang="ja">Vol.04 — 2026年 冬号 — 東京カーカルチャー</span>
+          </p>
+          <h1 class="masthead"><span class="masthead__a">Miguel</span> <span class="masthead__b">Madrigal</span></h1>
+          <p class="tagline">
+            <span class="en" lang="en">Automotive photographer &amp; content creator · Tokyo, Japan</span>
+            <span class="ja" lang="ja">カーフォトグラファー ＆ コンテンツクリエイター · 東京</span>
+          </p>
+        </div>
+
+        <div class="cover__foot">
+          <a class="coverline" href="#s-porsche-935-k3">
+            <span class="coverline__k"><span class="en" lang="en">Cover story</span><span class="ja" lang="ja">巻頭特集</span></span>
+            <span class="coverline__t"><span class="en" lang="en">Neon Nights</span><span class="ja" lang="ja">ネオンの夜</span></span>
+            <span class="coverline__s"><span class="en" lang="en">Porsche 935 K3 in Shinjuku</span><span class="ja" lang="ja">新宿のポルシェ 935 K3</span></span>
+          </a>
+          <ul class="coverlines">
+            <li><a href="#s-initial-d-heritage"><span class="en" lang="en">Initial D Heritage</span><span class="ja" lang="ja">イニシャルD ヘリテージ</span></a></li>
+            <li><a href="#s-touge-formation"><span class="en" lang="en">Touge Formation</span><span class="ja" lang="ja">峠フォーメーション</span></a></li>
+            <li><a href="#s-midnight-godzilla"><span class="en" lang="en">Midnight Godzilla</span><span class="ja" lang="ja">真夜中のゴジラ</span></a></li>
+          </ul>
+          <div class="cover__cta">
+            <a class="btn btn--accent" href="https://ig.me/m/migumadrigal" target="_blank" rel="noopener">
+              <span class="en" lang="en">DM to book</span><span class="ja" lang="ja">DMで予約する</span>
+            </a>
+            <a class="btn btn--ghost" href="#rates">
+              <span class="en" lang="en">Packages from ¥10,000</span><span class="ja" lang="ja">プラン ¥10,000〜</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <p class="tate cover__tate" lang="ja" aria-hidden="true">東京で、車を撮る。</p>
+    </section>
+
+    <!-- ============ CONTENTS ============ -->
+    <nav class="toc" id="contents" aria-labelledby="toc-h">
+      <h2 class="toc__h" id="toc-h"><span class="en" lang="en">In this issue</span><span class="ja" lang="ja">目次</span></h2>
+      <ol class="toc__list" id="toc-list"><!-- rendered from scripts/magazine-data.js --></ol>
+    </nav>
+
+    <!-- ============ FEATURES ============ -->
+    <section class="features" id="features" aria-label="Feature stories">
+      <!-- rendered from scripts/magazine-data.js -->
+      <noscript><p class="noscript">Photos load with JavaScript in this mockup. The production build will ship them as plain HTML.</p></noscript>
+    </section>
+
+    <!-- ============ MORE SHOOTS ============ -->
+    <section class="garage" id="garage">
+      <header class="sec-head">
+        <p class="sec-head__k"><span class="en" lang="en">Back pages</span><span class="ja" lang="ja">バックページ</span></p>
+        <h2 class="sec-head__t"><span class="en" lang="en">More from the garage</span><span class="ja" lang="ja">その他の撮影</span></h2>
+      </header>
+      <div class="garage__grid" id="garage-grid"><!-- rendered from scripts/magazine-data.js --></div>
+    </section>
+
+    <!-- ============ ABOUT (paper page) ============ -->
+    <section class="paper about" id="about">
+      <p class="tate about__tate" lang="ja" aria-hidden="true">写真家について</p>
+      <div class="about__inner">
+        <figure class="about__photo">
+          <img src="assets/images/miguel-avatar.jpg" width="806" height="1024" loading="lazy" decoding="async" alt="Miguel Madrigal, automotive photographer in Tokyo">
+          <figcaption>
+            <span class="en" lang="en">Miguel Madrigal — @migumadrigal</span>
+            <span class="ja" lang="ja">ミゲル・マドリガル — @migumadrigal</span>
+          </figcaption>
+        </figure>
+        <div class="about__text">
+          <p class="sec-head__k"><span class="en" lang="en">The photographer</span><span class="ja" lang="ja">プロフィール</span></p>
+          <h2 class="sec-head__t"><span class="en" lang="en">Shooting cars in Tokyo.</span><span class="ja" lang="ja">東京で車を撮ってます。</span></h2>
+          <div class="prose">
+            <p class="en dropcap" lang="en">Hey! I'm Miguel, an automotive photographer based in Tokyo, Japan. My goal is to create art; I want to make work that you'd hang on the wall like a painting or a wallpaper on your phone. With whatever car you have, I'll make it feel like a product straight out of a commercial advertisement. People usually keep a picture of a loved one in a frame on their shelves or in their phone case, but I rather have a photo of my beloved car.</p>
+            <p class="en" lang="en">Aside from being a photographer, I also just like cars. I love the car scene here in Tokyo and it's great to meet many different kinds of people! My clients are really chill people and a lot of the times we're just having fun conversations in the midst of the shoot. If you're interested in having a session, please shoot me a quick DM!</p>
+            <p class="ja" lang="ja">こんにちは！東京を拠点に活動しているカーフォトグラファーのミゲルです。私の目標は「アート」を作ること。まるで壁に飾る絵画やスマホの壁紙にしたくなるような作品を生み出したいと思っています。どんな車であっても、コマーシャル広告から飛び出してきたような一枚に仕上げます。普通は大切な人の写真を写真立てやスマホケースに入れますが、私は自分の愛車の写真を飾りたいタイプです。</p>
+            <p class="ja" lang="ja">フォトグラファーである以前に、ただの車好きでもあります。東京の車カルチャーが大好きで、色んな人たちに出会えるのが本当に楽しいです！クライアントはみんな最高にチルな人たちばかりで、撮影中も車トークで盛り上がることがほとんどです。もし撮影に興味があれば、気軽にDMを送ってください！</p>
+          </div>
+          <dl class="facts">
+            <div><dt><span class="en" lang="en">Instagram followers</span><span class="ja" lang="ja">インスタフォロワー</span></dt><dd>8k+</dd></div>
+            <div><dt><span class="en" lang="en">Based in</span><span class="ja" lang="ja">活動拠点</span></dt><dd><span class="en" lang="en">Tokyo</span><span class="ja" lang="ja">東京</span></dd></div>
+            <div><dt><span class="en" lang="en">Bookings</span><span class="ja" lang="ja">撮影状況</span></dt><dd><span class="en" lang="en">Open</span><span class="ja" lang="ja">受付中</span></dd></div>
+          </dl>
+          <p class="gear">
+            <span class="gear__k"><span class="en" lang="en">In the bag</span><span class="ja" lang="ja">機材</span></span>
+            Sony A6700 / A6400 / A6000 · Tamron 17-70mm F2.8 · Sigma 16mm F1.4 · TTArtisan 27mm F2.8
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ RATE CARD (paper page) ============ -->
+    <section class="paper rates" id="rates">
+      <header class="sec-head">
+        <p class="sec-head__k"><span class="en" lang="en">Rate card</span><span class="ja" lang="ja">料金表</span></p>
+        <h2 class="sec-head__t"><span class="en" lang="en">Photo shoots for your car</span><span class="ja" lang="ja">愛車の撮影プラン</span></h2>
+        <p class="sec-head__d"><span class="en" lang="en">Simple prices. No hidden costs. Pick a package and send me a message.</span><span class="ja" lang="ja">シンプルな料金で追加費用なし。プランを選んでメッセージをください。</span></p>
+      </header>
+
+      <ol class="ratelist">
+        <li class="rate">
+          <span class="rate__no" aria-hidden="true">A</span>
+          <div class="rate__main">
+            <h3 class="rate__name"><span class="en" lang="en">Basic</span><span class="ja" lang="ja">ベーシック</span></h3>
+            <p class="rate__tag"><span class="en" lang="en">Easy and affordable</span><span class="ja" lang="ja">手軽でお得</span></p>
+            <ul class="rate__list">
+              <li><span class="en" lang="en">1 location</span><span class="ja" lang="ja">ロケーション1か所</span></li>
+              <li><span class="en" lang="en">30 minutes</span><span class="ja" lang="ja">撮影30分</span></li>
+              <li><span class="en" lang="en">5 edited photos</span><span class="ja" lang="ja">編集済み写真5枚</span></li>
+              <li><span class="en" lang="en">Great for your first shoot</span><span class="ja" lang="ja">初めての撮影におすすめ</span></li>
+            </ul>
+          </div>
+          <p class="rate__price">¥10,000</p>
+          <a class="btn btn--ink rate__btn" href="#book" data-service="basic"><span class="en" lang="en">Book this</span><span class="ja" lang="ja">予約する</span></a>
+        </li>
+
+        <li class="rate rate--pick">
+          <span class="rate__no" aria-hidden="true">B</span>
+          <div class="rate__main">
+            <h3 class="rate__name"><span class="en" lang="en">Standard</span><span class="ja" lang="ja">スタンダード</span>
+              <span class="stamp"><span class="en" lang="en">Most popular</span><span class="ja" lang="ja">人気No.1</span></span></h3>
+            <p class="rate__tag"><span class="en" lang="en">More photos, more places</span><span class="ja" lang="ja">写真も場所も多め</span></p>
+            <ul class="rate__list">
+              <li><span class="en" lang="en">2 locations</span><span class="ja" lang="ja">ロケーション2か所</span></li>
+              <li><span class="en" lang="en">1 hour</span><span class="ja" lang="ja">撮影1時間</span></li>
+              <li><span class="en" lang="en">15 edited photos</span><span class="ja" lang="ja">編集済み写真15枚</span></li>
+              <li><span class="en" lang="en">Outside, inside, wheels and engine</span><span class="ja" lang="ja">外装・内装・ホイール・エンジン</span></li>
+            </ul>
+          </div>
+          <p class="rate__price">¥25,000</p>
+          <a class="btn btn--accent rate__btn" href="#book" data-service="standard"><span class="en" lang="en">Book this</span><span class="ja" lang="ja">予約する</span></a>
+        </li>
+
+        <li class="rate">
+          <span class="rate__no" aria-hidden="true">C</span>
+          <div class="rate__main">
+            <h3 class="rate__name"><span class="en" lang="en">Rolling Shots</span><span class="ja" lang="ja">ローリング撮影</span></h3>
+            <p class="rate__tag"><span class="en" lang="en">Your car in motion</span><span class="ja" lang="ja">走っている愛車を撮影</span></p>
+            <ul class="rate__list">
+              <li><span class="en" lang="en">Photos of your car while driving</span><span class="ja" lang="ja">走行中の愛車を撮影</span></li>
+              <li><span class="en" lang="en">Parked photos too</span><span class="ja" lang="ja">停車写真も含む</span></li>
+              <li><span class="en" lang="en">1.5 hours</span><span class="ja" lang="ja">撮影1.5時間</span></li>
+              <li><span class="en" lang="en">20 edited photos</span><span class="ja" lang="ja">編集済み写真20枚</span></li>
+            </ul>
+          </div>
+          <p class="rate__price">¥40,000</p>
+          <a class="btn btn--ink rate__btn" href="#book" data-service="rolling"><span class="en" lang="en">Book this</span><span class="ja" lang="ja">予約する</span></a>
+        </li>
+      </ol>
+
+      <p class="rates__other">
+        <span class="en" lang="en">Need something different? Events, businesses, or a custom shoot?</span>
+        <span class="ja" lang="ja">イベントや法人案件など、プラン以外のご相談もどうぞ。</span>
+        <a href="#book" data-service="other"><span class="en" lang="en">Ask me →</span><span class="ja" lang="ja">お問い合わせはこちら →</span></a>
+      </p>
+
+      <ul class="fineprint" aria-label="Guarantees">
+        <li>
+          <h3><span class="en" lang="en">100% Satisfaction Guarantee</span><span class="ja" lang="ja">100% 満足保証</span></h3>
+          <p><span class="en" lang="en">If you don’t absolutely love your final edited images, we will do a complete reshoot for free, or issue a 100% full refund. Zero risk.</span><span class="ja" lang="ja">納品した写真の仕上がりにご満足いただけない場合、無料で再撮影を行うか、全額返金いたします。リスクは一切ありません。</span></p>
+        </li>
+        <li>
+          <h3><span class="en" lang="en">Private Online Gallery</span><span class="ja" lang="ja">プライベートオンラインギャラリー</span></h3>
+          <p><span class="en" lang="en">Your high-resolution, ready-to-post edits will be delivered securely via a beautifully formatted private online gallery link.</span><span class="ja" lang="ja">高解像度のレタッチ済みデータを、専用のプライベートオンラインギャラリーにて安全かつスムーズに納品いたします。</span></p>
+        </li>
+        <li>
+          <h3><span class="en" lang="en">Weather Guarantee</span><span class="ja" lang="ja">雨天時の無料リスケジュール</span></h3>
+          <p><span class="en" lang="en">Car photography is all about lighting. If it rains heavily on our scheduled day, we can easily move your session to a new date with no penalty fees.</span><span class="ja" lang="ja">車の撮影において天候は非常に重要です。もし撮影予定日が悪天候の場合は、ペナルティなしで別の日程へ無料で変更できます。</span></p>
+        </li>
+      </ul>
+    </section>
+
+    <!-- ============ BOOK / CONTACT ============ -->
+    <section class="book" id="book">
+      <header class="sec-head">
+        <p class="sec-head__k"><span class="en" lang="en">Bookings &amp; inquiries</span><span class="ja" lang="ja">ご予約・お問い合わせ</span></p>
+        <h2 class="sec-head__t"><span class="en" lang="en">Reserve your shoot.</span><span class="ja" lang="ja">撮影のご予約</span></h2>
+      </header>
+
+      <div class="book__grid">
+        <div class="book__dm">
+          <a class="dm" href="https://ig.me/m/migumadrigal" target="_blank" rel="noopener">
+            <span class="dm__k"><span class="en" lang="en">Fastest reply</span><span class="ja" lang="ja">いちばん早い</span></span>
+            <span class="dm__t">DM @migumadrigal</span>
+            <span class="dm__d"><span class="en" lang="en">Send me a DM on Instagram with your car and the date you want. I reply fast.</span><span class="ja" lang="ja">車種と希望日を添えて、InstagramのDMでお気軽にどうぞ。すぐに返信します。</span></span>
+          </a>
+          <p class="book__alt">
+            <a href="mailto:miguelmadrigalwork@gmail.com">miguelmadrigalwork@gmail.com</a>
+            <span><span class="en" lang="en">Tokyo, Japan</span><span class="ja" lang="ja">東京・日本</span></span>
+          </p>
+        </div>
+
+        <form class="form" id="book-form" novalidate>
+          <div class="field">
+            <label for="f-name"><span class="en" lang="en">Name</span><span class="ja" lang="ja">お名前</span></label>
+            <input id="f-name" name="name" type="text" autocomplete="name" required>
+          </div>
+          <div class="field">
+            <label for="f-email"><span class="en" lang="en">Email</span><span class="ja" lang="ja">メールアドレス</span></label>
+            <input id="f-email" name="email" type="email" autocomplete="email" inputmode="email" required>
+          </div>
+          <div class="field">
+            <label for="f-service"><span class="en" lang="en">Package</span><span class="ja" lang="ja">プラン</span></label>
+            <select id="f-service" name="service">
+              <option value="" data-en="Choose a package…" data-ja="選択してください…">Choose a package…</option>
+              <option value="basic" data-en="Basic — ¥10,000" data-ja="ベーシック — ¥10,000">Basic — ¥10,000</option>
+              <option value="standard" data-en="Standard — ¥25,000" data-ja="スタンダード — ¥25,000">Standard — ¥25,000</option>
+              <option value="rolling" data-en="Rolling Shots — ¥40,000" data-ja="ローリング撮影 — ¥40,000">Rolling Shots — ¥40,000</option>
+              <option value="other" data-en="Something else" data-ja="その他・ご相談">Something else</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="f-msg"><span class="en" lang="en">Your car &amp; shoot ideas</span><span class="ja" lang="ja">車種・撮影のご希望</span></label>
+            <textarea id="f-msg" name="message" rows="4" required></textarea>
+          </div>
+          <button class="btn btn--accent form__send" type="submit"><span class="en" lang="en">Send inquiry</span><span class="ja" lang="ja">送信する</span></button>
+          <p class="form__status" id="form-status" role="status" hidden></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ COLOPHON / FOOTER ============ -->
+  <footer class="colophon">
+    <div class="colophon__grid">
+      <div>
+        <p class="colophon__mark">MIGU<span>MADRIGAL</span></p>
+        <p class="colophon__d"><span class="en" lang="en">Capturing automotive art across Japan.</span><span class="ja" lang="ja">日本中のクルマを、アートとして。</span></p>
+        <a class="colophon__ig" href="https://instagram.com/migumadrigal" target="_blank" rel="noopener">Instagram — @migumadrigal</a>
+      </div>
+      <nav aria-labelledby="areas-h">
+        <h2 id="areas-h" class="colophon__h"><span class="en" lang="en">Shoot areas</span><span class="ja" lang="ja">撮影エリア</span></h2>
+        <ul class="colophon__list">
+          <li><a href="tokyo.html"><span class="en" lang="en">Tokyo &amp; Shuto Expressway</span><span class="ja" lang="ja">東京・首都高速</span></a></li>
+          <li><a href="yokohama.html"><span class="en" lang="en">Yokohama &amp; Daikoku PA</span><span class="ja" lang="ja">横浜・大黒PA</span></a></li>
+          <li><a href="kamakura.html"><span class="en" lang="en">Kamakura &amp; Shonan Coast</span><span class="ja" lang="ja">鎌倉・湘南海岸</span></a></li>
+          <li><a href="saitama.html"><span class="en" lang="en">Saitama &amp; Kan-Etsu Exp</span><span class="ja" lang="ja">埼玉・関越道</span></a></li>
+          <li><a href="hakone.html"><span class="en" lang="en">Hakone &amp; Mt. Fuji Touge</span><span class="ja" lang="ja">箱根・富士山峠</span></a></li>
+          <li><a href="chiba.html"><span class="en" lang="en">Chiba &amp; Aqua-Line</span><span class="ja" lang="ja">千葉・アクアライン</span></a></li>
+        </ul>
+      </nav>
+      <div>
+        <h2 class="colophon__h"><span class="en" lang="en">Supported by</span><span class="ja" lang="ja">スポンサー</span></h2>
+        <ul class="colophon__list colophon__list--sponsors">
+          <li>K&amp;F CONCEPT</li>
+          <li>PGYTECH</li>
+        </ul>
+      </div>
+    </div>
+    <p class="colophon__c">© 2026 Miguel Madrigal Photography. <span class="en" lang="en">All rights reserved.</span><span class="ja" lang="ja">無断転載を禁じます。</span></p>
+  </footer>
+
+  <!-- ============ MOBILE BOOKING DOCK ============ -->
+  <div class="dock" id="dock" hidden>
+    <a class="btn btn--accent" href="https://ig.me/m/migumadrigal" target="_blank" rel="noopener">DM @migumadrigal</a>
+    <a class="btn btn--ghost" href="#rates"><span class="en" lang="en">Packages</span><span class="ja" lang="ja">プラン</span></a>
+  </div>
+
+  <!-- ============ LIGHTBOX ============ -->
+  <dialog class="lb" id="lb" aria-label="Photo viewer">
+    <button type="button" class="lb__close" id="lb-close" aria-label="Close">×</button>
+    <button type="button" class="lb__nav lb__nav--prev" id="lb-prev" aria-label="Previous photo">‹</button>
+    <img class="lb__img" id="lb-img" alt="">
+    <button type="button" class="lb__nav lb__nav--next" id="lb-next" aria-label="Next photo">›</button>
+    <p class="lb__cap" id="lb-cap"></p>
+  </dialog>
+
+  <script src="scripts/magazine-data.js"></script>
+  <script src="scripts/magazine.js"></script>
+</body>
+</html>
