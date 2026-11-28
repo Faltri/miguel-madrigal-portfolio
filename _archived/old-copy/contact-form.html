@@ -1,15 +1,12 @@
 <!--
-  The contact form, taken off the site on 2026-11-28.
+  A copy of the contact form markup as it was on 2026-11-28.
 
-  Why: it posted to FormSubmit (formsubmit.co/ajax/miguelmadrigalwork@gmail.com). FormSubmit
-  answered "success" to four test messages, but none reached Miguel's inbox or spam. A form that
-  says "Sent" for messages nobody receives is worse than no form, so it was removed until a mail
-  service is proven to deliver.
+  History: the form used FormSubmit, which answered "success" to four test messages and delivered
+  none, so the form was taken off the site that day. It was then rewired to Web3Forms (see FORM_URL
+  and FORM_KEY in scripts/site.js) and put back in index.html. The live copy is the one in
+  index.html; this file is only a backup.
 
-  To bring it back: paste this block into index.html inside <div class="contact__grid">, after the
-  </div> that closes contact__direct; point FORM_URL in scripts/site.js at the new service; send a
-  test and have Miguel confirm it arrived BEFORE publishing; then run "npm run areas".
-  The script (scripts/site.js) and styles (styles/site.css) for the form are still in place.
+  Rule: never publish a contact form until Miguel has seen a test message arrive in his inbox.
 -->
         <form class="form" id="book-form" novalidate>
           <!-- Trap for spam robots. People never see or fill it. Its name must not look like a real field

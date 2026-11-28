@@ -9,7 +9,12 @@
   var $ = function (s, r) { return (r || document).querySelector(s); };
   var $$ = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
   var EMAIL = 'miguelmadrigalwork@gmail.com';
-  var FORM_URL = 'https://formsubmit.co/ajax/' + EMAIL;
+  // The form is delivered by Web3Forms to the inbox its access key belongs to (Miguel's work inbox).
+  // The key is meant to be public: it can only send mail to that one inbox. To change the inbox,
+  // make a new key at web3forms.com with the new address and replace it here.
+  // (FormSubmit was used before; it accepted messages and never delivered them. Do not go back to it.)
+  var FORM_URL = 'https://api.web3forms.com/submit';
+  var FORM_KEY = '61d0b4e4-3895-4721-ac07-84a0cc522553';
 
   /* ---------- language (same storage key as the old site, so visitors keep their choice) ---------- */
   var LANG_KEY = 'portfolio-lang';
@@ -145,13 +150,13 @@
         method: 'POST',
         headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
         body: JSON.stringify({
-          _subject: 'Website enquiry from ' + name,
-          _replyto: email,                       // so "Reply" in Gmail answers the visitor
-          _template: 'table',
-          Name: name,
-          Email: email,
-          Service: select.value ? option.getAttribute('data-en') : 'N/A',
-          Message: message
+          access_key: FORM_KEY,
+          subject: 'Website enquiry from ' + name,
+          from_name: 'migumadrigal.com',
+          name: name,
+          email: email,                          // Web3Forms uses this as reply-to, so "Reply" answers the visitor
+          package: select.value ? option.getAttribute('data-en') : 'Not chosen',
+          message: message
         })
       }).then(function (res) {
         // The mail service can answer "200 OK" and still refuse the message,
